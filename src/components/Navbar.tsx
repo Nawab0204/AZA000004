@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Menu, X } from 'lucide-react';
-import { BRAND_NAME } from '../data/siteData';
+import { BRAND_NAME, MAIN_LOGO_IMG } from '../data/siteData';
 import type { PageRoute } from '../types';
 
 interface NavbarProps {
@@ -33,18 +33,24 @@ export const Navbar: React.FC<NavbarProps> = ({ currentRoute, onNavigate }) => {
 
   return (
     <header className="sticky top-0 z-40 bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#E5DFD7]">
-      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-8">
-        {/* Zone 1: Single-line Brand Wordmark */}
+      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 h-24 sm:h-28 lg:h-32 flex items-center justify-between gap-6 sm:gap-8">
+        {/* Zone 1: Main Brand Logo */}
         <a
           href="/"
           onClick={(e) => handleLinkClick(e, '/')}
-          className="font-display text-xl sm:text-2xl font-semibold tracking-tight text-[#1C1917] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9A5B13]"
+          aria-label={`${BRAND_NAME} — Home`}
+          className="inline-flex items-center shrink-0 py-1 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9A5B13]"
         >
-          {BRAND_NAME}
+          <img
+            src={MAIN_LOGO_IMG}
+            alt={BRAND_NAME}
+            referrerPolicy="no-referrer"
+            className="h-20 sm:h-24 lg:h-28 w-auto object-contain mix-blend-multiply"
+          />
         </a>
 
         {/* Zone 2: Concise single-line navigation links */}
-        <nav aria-label="Primary Navigation" className="hidden lg:flex items-center gap-7">
+        <nav aria-label="Primary Navigation" className="hidden lg:flex items-center gap-6 xl:gap-7">
           {PRIMARY_LINKS.map((item) => {
             const isActive = currentRoute === item.route;
             return (

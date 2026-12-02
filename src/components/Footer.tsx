@@ -1,5 +1,6 @@
 import React from 'react';
-import { BRAND_NAME, PLACEHOLDER_BUSINESS_INFO } from '../data/siteData';
+import { BRAND_NAME, CONTACT_INFO, MAIN_LOGO_IMG, PLACEHOLDER_BUSINESS_INFO } from '../data/siteData';
+import { SocialLinksRow } from './SocialIcons';
 import type { PageRoute } from '../types';
 
 interface FooterProps {
@@ -21,17 +22,39 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <a
               href="/"
               onClick={(e) => handleNav(e, '/')}
-              className="font-display text-2xl font-semibold tracking-tight text-[#1C1917] inline-block"
+              aria-label={`${BRAND_NAME} — Home`}
+              className="inline-block focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9A5B13]"
             >
-              {BRAND_NAME}
+              <img
+                src={MAIN_LOGO_IMG}
+                alt={BRAND_NAME}
+                referrerPolicy="no-referrer"
+                className="h-28 sm:h-40 w-auto object-contain mix-blend-multiply"
+              />
             </a>
             <p className="text-sm text-[#57534E] leading-relaxed max-w-sm">
-              Bespoke fitted kitchens, calm bedrooms, custom wardrobes, and architectural media walls tailored around your home.
+              {CONTACT_INFO.intro}
             </p>
-            <div className="pt-2 space-y-1.5 text-xs text-[#57534E]">
-              <p>{PLACEHOLDER_BUSINESS_INFO.showroomAddress}</p>
-              <p>{PLACEHOLDER_BUSINESS_INFO.email}</p>
-              <p>{PLACEHOLDER_BUSINESS_INFO.phone}</p>
+            <div className="pt-1 space-y-1.5 text-xs text-[#57534E]">
+              <p>
+                <span className="font-semibold text-[#1C1917]">{CONTACT_INFO.studioLabel}:</span>{' '}
+                {CONTACT_INFO.studioLocation}
+              </p>
+              <p>
+                <span className="font-semibold text-[#1C1917]">{CONTACT_INFO.directContactLabel}:</span>{' '}
+                <a href={CONTACT_INFO.phoneHref} className="hover:text-[#9A5B13] transition-colors">
+                  {CONTACT_INFO.phoneDisplay}
+                </a>
+              </p>
+              <p>
+                <span className="font-semibold text-[#1C1917]">{CONTACT_INFO.emailLabel}:</span>{' '}
+                <a href={CONTACT_INFO.emailHref} className="hover:text-[#9A5B13] transition-colors">
+                  {CONTACT_INFO.email}
+                </a>
+              </p>
+            </div>
+            <div className="pt-2">
+              <SocialLinksRow />
             </div>
           </div>
 

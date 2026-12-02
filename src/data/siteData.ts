@@ -1,4 +1,5 @@
-// Generated architectural & studio interior photography
+// Brand logo & generated architectural / studio interior photography
+import mainLogoImg from '../assets/images/main-logo.png';
 import heroKitchenImg from '../assets/images/hero_bespoke_kitchen_1796206469246.jpg';
 import heroBedroomImg from '../assets/images/hero_fitted_bedroom_1796206470360.jpg';
 import heroWardrobeImg from '../assets/images/hero_walkin_wardrobe_1796206470366.jpg';
@@ -45,6 +46,40 @@ import type {
 } from '../types';
 
 export const BRAND_NAME = 'AZA Kitchens & Bedrooms';
+export const MAIN_LOGO_IMG = mainLogoImg;
+
+export const CONTACT_INFO = {
+  heading: 'Connect.',
+  intro: "We're based in Birmingham and serve clients across the Midlands. Reach out for a consultation.",
+  studioLabel: 'Birmingham Studio',
+  studioLocation: 'Birmingham',
+  serviceArea: 'Birmingham & across the Midlands',
+  directContactLabel: 'Direct Contact',
+  phoneDisplay: '07883 758995',
+  phoneHref: 'tel:+447883758995',
+  emailLabel: 'Email',
+  email: 'Info@azakitchens.uk',
+  emailHref: 'mailto:Info@azakitchens.uk',
+  whatsappUrl: 'https://api.whatsapp.com/send/?phone=447883758995&text&type=phone_number&app_absent=0',
+};
+
+export const SOCIAL_LINKS = [
+  {
+    id: 'instagram',
+    name: 'Instagram',
+    url: 'https://www.instagram.com/abuzaid_2222/reels/',
+  },
+  {
+    id: 'facebook',
+    name: 'Facebook',
+    url: 'https://web.facebook.com/profile.php?id=61575408584038',
+  },
+  {
+    id: 'tiktok',
+    name: 'TikTok',
+    url: 'https://www.tiktok.com/@aza_kitchen.bedroom',
+  },
+] as const;
 
 export const STUDIO_IMAGES = {
   installationCraft: assetAboutImg,
@@ -169,12 +204,12 @@ export const HOME_FEATURED_PRODUCTS: (ProductGalleryItem & { route: PageRoute })
 
 export const PLACEHOLDER_BUSINESS_INFO = {
   legalEntity: '[Placeholder: Legal Business Name & Registration Number]',
-  showroomAddress: '[Placeholder: Showroom & Studio Address]',
-  serviceRegion: '[Placeholder: Primary Service Region]',
-  email: '[Placeholder: Contact Email Address]',
-  phone: '[Placeholder: Telephone Number]',
+  showroomAddress: 'Birmingham (Full Street Address: [Placeholder: Street Address])',
+  serviceRegion: 'Birmingham & across the Midlands',
+  email: 'Info@azakitchens.uk',
+  phone: '07883 758995',
   openingHours: '[Placeholder: Showroom & Consultation Hours]',
-  dataProtectionOfficer: '[Placeholder: Data Protection Contact Name / Email]',
+  dataProtectionOfficer: '[Placeholder: Data Protection Contact Name / Info@azakitchens.uk]',
   warrantyDuration: '[Placeholder: Confirmed Cabinetry & Workmanship Warranty Period]',
   hardwareWarrantyNote: '[Placeholder: Hardware Manufacturer Warranty Terms]',
   effectiveDate: '[Placeholder: Policy Effective Date]',

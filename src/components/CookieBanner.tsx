@@ -35,7 +35,7 @@ export const CookieBanner: React.FC<CookieBannerProps> = ({ onNavigate }) => {
   return (
     <aside
       aria-label="Cookie preference notice"
-      className="fixed bottom-3 left-3 right-3 sm:left-auto sm:right-6 sm:bottom-6 sm:max-w-md z-50 bg-white border border-[#E5DFD7] rounded-xl p-4 shadow-lg"
+      className="fixed bottom-20 left-3 right-3 sm:left-6 sm:right-auto sm:bottom-6 sm:max-w-md z-50 bg-white border border-[#E5DFD7] rounded-xl p-4 shadow-lg"
     >
       <div className="flex flex-col gap-3">
         <p className="text-xs text-[#57534E] leading-relaxed">

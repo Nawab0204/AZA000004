@@ -5,7 +5,8 @@ import { SafeImage } from '../components/SafeImage';
 import { ConsultationForm } from '../components/ConsultationForm';
 import { FinishExplorer } from '../components/FinishExplorer';
 import { GalleryLightbox } from '../components/GalleryLightbox';
-import { HOME_FEATURED_PRODUCTS, SERVICE_PAGES, STUDIO_IMAGES } from '../data/siteData';
+import { SocialLinksRow } from '../components/SocialIcons';
+import { CONTACT_INFO, HOME_FEATURED_PRODUCTS, SERVICE_PAGES, STUDIO_IMAGES } from '../data/siteData';
 import type { LightboxSlide, PageRoute } from '../types';
 
 interface HomePageProps {
@@ -321,14 +322,42 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
           <div className="lg:col-span-5 space-y-5">
             <p className="text-xs font-medium text-[#9A5B13] tracking-wide">
-              Start Your Project
+              {CONTACT_INFO.heading}
             </p>
             <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1C1917] leading-tight">
               Book a design consultation for your home.
             </h2>
             <p className="text-base text-[#57534E] leading-relaxed">
-              Share which rooms you are planning—kitchens, bedrooms, custom wardrobes, or a living room media wall—and outline your preferred style and timeline.
+              {CONTACT_INFO.intro}
             </p>
+
+            <dl className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-[#F3EFEA] border border-[#E5DFD7] rounded-xl p-5 text-sm">
+              <div>
+                <dt className="text-xs text-[#57534E]">{CONTACT_INFO.studioLabel}</dt>
+                <dd className="font-semibold text-[#1C1917] mt-0.5">{CONTACT_INFO.studioLocation}</dd>
+              </div>
+              <div>
+                <dt className="text-xs text-[#57534E]">{CONTACT_INFO.directContactLabel}</dt>
+                <dd className="font-semibold text-[#1C1917] mt-0.5 tabular-nums">
+                  <a href={CONTACT_INFO.phoneHref} className="hover:text-[#9A5B13] transition-colors">
+                    {CONTACT_INFO.phoneDisplay}
+                  </a>
+                </dd>
+              </div>
+              <div className="sm:col-span-2">
+                <dt className="text-xs text-[#57534E]">{CONTACT_INFO.emailLabel}</dt>
+                <dd className="font-semibold text-[#1C1917] mt-0.5">
+                  <a href={CONTACT_INFO.emailHref} className="hover:text-[#9A5B13] transition-colors">
+                    {CONTACT_INFO.email}
+                  </a>
+                </dd>
+              </div>
+            </dl>
+
+            <div className="space-y-2">
+              <p className="text-xs font-semibold text-[#1C1917]">Follow us</p>
+              <SocialLinksRow />
+            </div>
 
             <div className="pt-4 border-t border-[#E5DFD7] space-y-3 text-sm text-[#57534E]">
               <p>

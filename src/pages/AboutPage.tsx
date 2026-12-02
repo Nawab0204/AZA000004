@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { SafeImage } from '../components/SafeImage';
-import { PLACEHOLDER_BUSINESS_INFO, STUDIO_IMAGES } from '../data/siteData';
+import { CONTACT_INFO, PLACEHOLDER_BUSINESS_INFO, STUDIO_IMAGES } from '../data/siteData';
 import type { PageRoute } from '../types';
 
 interface AboutPageProps {
@@ -185,29 +185,41 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
 
         <div className="lg:col-span-7 flex flex-col justify-center space-y-6">
           <div className="space-y-2">
-            <p className="text-xs font-medium text-[#9A5B13] tracking-wide">Transparent Information</p>
+            <p className="text-xs font-medium text-[#9A5B13] tracking-wide">{CONTACT_INFO.heading}</p>
             <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#1C1917]">
-              Studio Details & Next Steps
+              {CONTACT_INFO.studioLabel} & Enquiries
             </h2>
             <p className="text-sm sm:text-base text-[#57534E] leading-relaxed">
-              Unconfirmed company particulars below are intentionally marked as placeholders so nothing is assumed or overstated.
+              {CONTACT_INFO.intro} Unconfirmed legal and opening hour particulars remain marked as placeholders.
             </p>
           </div>
 
           <dl className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-white border border-[#E5DFD7] rounded-xl p-5 text-sm">
             <div>
-              <dt className="text-xs text-[#57534E]">Studio Address</dt>
-              <dd className="font-medium text-[#1C1917] mt-0.5">{PLACEHOLDER_BUSINESS_INFO.showroomAddress}</dd>
+              <dt className="text-xs text-[#57534E]">{CONTACT_INFO.studioLabel}</dt>
+              <dd className="font-medium text-[#1C1917] mt-0.5">{CONTACT_INFO.studioLocation}</dd>
             </div>
             <div>
               <dt className="text-xs text-[#57534E]">Service Coverage</dt>
-              <dd className="font-medium text-[#1C1917] mt-0.5">{PLACEHOLDER_BUSINESS_INFO.serviceRegion}</dd>
+              <dd className="font-medium text-[#1C1917] mt-0.5">{CONTACT_INFO.serviceArea}</dd>
             </div>
             <div>
-              <dt className="text-xs text-[#57534E]">Contact Email</dt>
-              <dd className="font-medium text-[#1C1917] mt-0.5">{PLACEHOLDER_BUSINESS_INFO.email}</dd>
+              <dt className="text-xs text-[#57534E]">{CONTACT_INFO.directContactLabel}</dt>
+              <dd className="font-medium text-[#1C1917] mt-0.5 tabular-nums">
+                <a href={CONTACT_INFO.phoneHref} className="hover:text-[#9A5B13] transition-colors">
+                  {CONTACT_INFO.phoneDisplay}
+                </a>
+              </dd>
             </div>
             <div>
+              <dt className="text-xs text-[#57534E]">{CONTACT_INFO.emailLabel}</dt>
+              <dd className="font-medium text-[#1C1917] mt-0.5">
+                <a href={CONTACT_INFO.emailHref} className="hover:text-[#9A5B13] transition-colors">
+                  {CONTACT_INFO.email}
+                </a>
+              </dd>
+            </div>
+            <div className="sm:col-span-2">
               <dt className="text-xs text-[#57534E]">Consultation Hours</dt>
               <dd className="font-medium text-[#1C1917] mt-0.5">{PLACEHOLDER_BUSINESS_INFO.openingHours}</dd>
             </div>

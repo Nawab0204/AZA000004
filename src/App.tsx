@@ -2,6 +2,7 @@ import React, { useEffect, useState, useCallback } from 'react';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { CookieBanner } from './components/CookieBanner';
+import { WhatsAppButton } from './components/WhatsAppButton';
 import { HomePage } from './pages/HomePage';
 import { ServicePage } from './pages/ServicePage';
 import { ProjectsPage } from './pages/ProjectsPage';
@@ -163,6 +164,7 @@ export const App: React.FC = () => {
       <Navbar currentRoute={currentRoute} onNavigate={navigate} />
       <main className="flex-1">{renderPage()}</main>
       <Footer onNavigate={navigate} />
+      <WhatsAppButton />
       <CookieBanner onNavigate={navigate} />
     </div>
   );
