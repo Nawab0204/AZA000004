@@ -1,0 +1,26 @@
+{
+  "name": "aza-kitchens-bedrooms",
+  "version": "1.0.0",
+  "description": "Independent website for AZA Kitchens & Bedrooms showcasing bespoke kitchens, fitted bedrooms, custom wardrobes, and architectural media walls.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3000 --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --port 3000 --host 0.0.0.0",
+    "start": "npx serve -s -p 3000 dist",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "lucide-react": "^1.86.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "serve": "^14.2.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
