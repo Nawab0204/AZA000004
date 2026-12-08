@@ -37,6 +37,8 @@ export const SafeImage: React.FC<SafeImageProps> = ({
       alt={alt}
       referrerPolicy="no-referrer"
       loading={priority ? 'eager' : 'lazy'}
+      decoding="async"
+      fetchPriority={priority ? 'high' : 'auto'}
       onError={() => setHasError(true)}
       className={className}
     />

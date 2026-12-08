@@ -1,3 +1,12 @@
+export type BrandInstallationRoute =
+  | '/wren-kitchen-installation'
+  | '/wickes-kitchen-installation'
+  | '/b-and-q-kitchen-installation'
+  | '/magnet-kitchen-installation'
+  | '/howdens-kitchen-installation'
+  | '/nobilia-kitchen-installation'
+  | '/schmidt-kitchen-installation';
+
 export type PageRoute =
   | '/'
   | '/kitchens'
@@ -11,12 +20,90 @@ export type PageRoute =
   | '/privacy-policy'
   | '/cookie-policy'
   | '/terms-and-conditions'
-  | '/warranty';
+  | '/warranty'
+  | BrandInstallationRoute;
 
 export interface PageSEO {
   title: string;
   description: string;
-  schemaType?: 'WebPage' | 'FAQPage' | 'AboutPage' | 'ContactPage' | 'CollectionPage';
+  schemaType?: 'WebPage' | 'FAQPage' | 'AboutPage' | 'ContactPage' | 'CollectionPage' | 'Service';
+}
+
+export interface BrandShowcaseItem {
+  id: string;
+  brandName: string;
+  shortName: string;
+  route: BrandInstallationRoute;
+  logoSrc: string;
+  logoAlt: string;
+  officialUrl: string;
+  originNote: string;
+  tagline: string;
+}
+
+export interface BrandServiceHighlight {
+  title: string;
+  detail: string;
+}
+
+export interface BrandFaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface BrandPageData {
+  id: string;
+  brandName: string;
+  route: BrandInstallationRoute;
+  logoSrc: string;
+  logoAlt: string;
+  officialUrl: string;
+  seo: PageSEO;
+  heroEyebrow: string;
+  h1: string;
+  heroLead: string;
+  heroImage: string;
+  heroImageAlt: string;
+  introHeading: string;
+  introParagraphs: string[];
+  brandOverviewHeading: string;
+  brandOverviewParagraphs: string[];
+  brandRanges: {
+    name: string;
+    notes: string;
+  }[];
+  servicesHeading: string;
+  servicesIntro: string;
+  services: BrandServiceHighlight[];
+  galleryHeading: string;
+  galleryIntro: string;
+  galleryItems: ProductGalleryItem[];
+  processHeading: string;
+  processIntro: string;
+  processSteps: {
+    step: string;
+    title: string;
+    detail: string;
+  }[];
+  trustHeading: string;
+  trustPoints: {
+    title: string;
+    detail: string;
+  }[];
+  faqs: BrandFaqItem[];
+  ctaHeading: string;
+  ctaBody: string;
+}
+
+export interface GoogleReviewItem {
+  id: string;
+  authorName: string;
+  authorUri?: string;
+  authorPhotoUri?: string;
+  rating: number;
+  text: string;
+  relativePublishTimeDescription?: string;
+  publishTime?: string;
 }
 
 export interface HeroSlide {
@@ -46,6 +133,41 @@ export interface ProductGalleryItem {
   description: string;
   image: string;
   imageAlt: string;
+  primaryLabel?: string;
+  alternateImage?: string;
+  alternateImageAlt?: string;
+  alternateLabel?: string;
+  catalogBadge?: string;
+}
+
+export interface ProjectCaseStudy {
+  id: string;
+  title: string;
+  subtitleTag: string;
+  badges: {
+    category: string;
+    layout: string;
+    finish: string;
+    services: string;
+  };
+  challenge: string;
+  solution: string;
+  specs: {
+    label: string;
+    value: string;
+  }[];
+  coverImage?: string;
+  coverImageAlt?: string;
+  secondaryCoverImage?: string;
+  secondaryCoverAlt?: string;
+  alternateToggleImage?: string;
+  alternateToggleAlt?: string;
+  videos: {
+    id: string;
+    label: string;
+    caption?: string;
+    videoSrc: string;
+  }[];
 }
 
 export interface ServiceDetail {
@@ -121,4 +243,15 @@ export interface LightboxSlide {
   description: string;
   image: string;
   imageAlt: string;
+}
+
+export interface VideoShowcaseItem {
+  id: string;
+  title: string;
+  category: Exclude<ProjectCategory, 'All'>;
+  duration: string;
+  orientation: 'landscape' | 'portrait';
+  summary: string;
+  finishPalette: string;
+  videoSrc: string;
 }

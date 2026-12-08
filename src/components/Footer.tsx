@@ -1,4 +1,5 @@
 import React from 'react';
+import { BRAND_SHOWCASE_ITEMS } from '../data/brandPagesData';
 import { BRAND_NAME, CONTACT_INFO, MAIN_LOGO_IMG, PLACEHOLDER_BUSINESS_INFO } from '../data/siteData';
 import { SocialLinksRow } from './SocialIcons';
 import type { PageRoute } from '../types';
@@ -16,7 +17,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
   return (
     <footer className="bg-[#F3EFEA] border-t border-[#E5DFD7] text-[#1C1917]">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           {/* Brand Summary */}
           <div className="lg:col-span-4 space-y-4">
             <a
@@ -29,7 +30,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 src={MAIN_LOGO_IMG}
                 alt={BRAND_NAME}
                 referrerPolicy="no-referrer"
-                className="h-28 sm:h-40 w-auto object-contain mix-blend-multiply"
+                className="h-28 sm:h-36 w-auto object-contain mix-blend-multiply"
               />
             </a>
             <p className="text-sm text-[#57534E] leading-relaxed max-w-sm">
@@ -59,7 +60,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           </div>
 
           {/* Spaces */}
-          <div className="lg:col-span-3 space-y-3">
+          <div className="lg:col-span-2 space-y-3">
             <h2 className="font-sans text-sm font-semibold text-[#1C1917]">Collections</h2>
             <ul className="space-y-2.5 text-sm">
               {[
@@ -76,6 +77,24 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                     className="text-[#57534E] hover:text-[#1C1917] transition-colors"
                   >
                     {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Kitchen Brands We Install */}
+          <div className="lg:col-span-2 space-y-3">
+            <h2 className="font-sans text-sm font-semibold text-[#1C1917]">Brands We Install</h2>
+            <ul className="space-y-2.5 text-sm">
+              {BRAND_SHOWCASE_ITEMS.map((brand) => (
+                <li key={brand.id}>
+                  <a
+                    href={brand.route}
+                    onClick={(e) => handleNav(e, brand.route)}
+                    className="text-[#57534E] hover:text-[#1C1917] transition-colors"
+                  >
+                    {brand.shortName}
                   </a>
                 </li>
               ))}
@@ -106,8 +125,8 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           </div>
 
           {/* Legal & Care */}
-          <div className="lg:col-span-3 space-y-3">
-            <h2 className="font-sans text-sm font-semibold text-[#1C1917]">Legal & Aftercare</h2>
+          <div className="lg:col-span-2 space-y-3">
+            <h2 className="font-sans text-sm font-semibold text-[#1C1917]">Legal &amp; Care</h2>
             <ul className="space-y-2.5 text-sm">
               {[
                 { label: 'Privacy Policy', route: '/privacy-policy' as PageRoute },
@@ -131,7 +150,9 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
         <div className="mt-12 pt-8 border-t border-[#E5DFD7] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#57534E]">
           <p>{BRAND_NAME}. {PLACEHOLDER_BUSINESS_INFO.legalEntity}.</p>
-          <p>All unconfirmed business and legal details are clearly marked as placeholders.</p>
+          <p>
+            Independent installation for major UK &amp; European kitchen brands. We are not an affiliated representative or partner of featured suppliers.
+          </p>
         </div>
       </div>
     </footer>

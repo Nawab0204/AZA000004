@@ -171,14 +171,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
         </div>
       </section>
 
-      {/* Studio Details & Placeholder Notice */}
-      <section className="bg-[#F3EFEA] border border-[#E5DFD7] rounded-2xl p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
-        <div className="lg:col-span-5">
-          <div className="h-full min-h-[280px] rounded-xl overflow-hidden border border-[#E5DFD7] bg-[#ECE5DC]">
+      {/* Studio Details & Birmingham Showcase Poster */}
+      <section className="bg-[#F3EFEA] border border-[#E5DFD7] rounded-2xl p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div className="lg:col-span-5 flex justify-center">
+          <div className="w-full max-w-[300px] aspect-[9/16] rounded-xl overflow-hidden border border-[#E5DFD7] bg-[#1C1917] shadow-sm">
             <SafeImage
-              src={STUDIO_IMAGES.wardrobeEditorial}
-              alt="Custom matte almond bedroom wardrobes and dressing alcove"
-              className="w-full h-full object-cover"
+              src={STUDIO_IMAGES.birminghamPoster}
+              alt="AZA Kitchen and Bedroom Birmingham studio showcase poster highlighting design, supply, install, and transform services"
+              className="w-full h-full object-contain"
             />
           </div>
         </div>

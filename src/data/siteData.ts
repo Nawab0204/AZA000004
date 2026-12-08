@@ -34,15 +34,44 @@ import assetBedroom2 from '../../assets/images/bedroom2.jpg';
 import assetBedroom3 from '../../assets/images/bedroom3.jpg';
 import assetBedroom4 from '../../assets/images/bedroom4.jpg';
 import assetBedroom5 from '../../assets/images/bedroom5.jpg';
+import assetKitchenAnthracite from '../../assets/images/kitchen-anthracite-handleless.jpg';
+import assetKitchenTaupeVaulted from '../../assets/images/kitchen-taupe-vaulted.jpg';
+import assetKitchenSageShaker from '../../assets/images/kitchen-sage-shaker.jpg';
+import assetKitchenSageShakerAlt from '../../assets/images/kitchen-sage-shaker-alt.jpg';
+import assetKitchenGreyUtility from '../../assets/images/kitchen-grey-utility-run.jpg';
+import assetKitchenConcreteL from '../../assets/images/kitchen-concrete-lshape.jpg';
+import assetBedroomCreamBridge from '../../assets/images/bedroom-cream-corner-bridge.jpg';
+import assetBedroomCreamNeutral from '../../assets/images/bedroom-cream-corner-neutral.jpg';
+import assetWardrobeDressingTv from '../../assets/images/wardrobe-open-dressing-tv.jpg';
+import assetWardrobeThreeBay from '../../assets/images/wardrobe-three-bay-drawers.jpg';
+import assetMediaWallSlattedVitrine from '../../assets/images/media-wall-slatted-vitrine.jpg';
+import assetAzaBirminghamPoster from '../../assets/images/aza-birmingham-showcase.jpg';
+
+// Real installation video walkthroughs in /assets/videos/ (video10 mid-install plaster excluded from public portfolio)
+import video2Url from '../../assets/videos/video2.mp4';
+import video3Url from '../../assets/videos/video3.mp4';
+import video4Url from '../../assets/videos/video4.mp4';
+import video5Url from '../../assets/videos/video5.mp4';
+import video6Url from '../../assets/videos/video6.mp4';
+import video7Url from '../../assets/videos/video7.mp4';
+import video8Url from '../../assets/videos/video8.mp4';
+import video9Url from '../../assets/videos/video9.mp4';
+import video11Url from '../../assets/videos/video11.mp4';
+import video12Url from '../../assets/videos/video12.mp4';
+import video13Url from '../../assets/videos/video13.mp4';
+import video14Url from '../../assets/videos/video14.mp4';
 
 import type {
+  BrandInstallationRoute,
   FaqItem,
   HeroSlide,
   PageRoute,
   PageSEO,
   ProductGalleryItem,
+  ProjectCaseStudy,
   ProjectShowcaseItem,
   ServiceDetail,
+  VideoShowcaseItem,
 } from '../types';
 
 export const BRAND_NAME = 'AZA Kitchens & Bedrooms';
@@ -89,6 +118,32 @@ export const STUDIO_IMAGES = {
   bedroomInteriorOpen: assetBedroom4,
   wardrobeWalnutDetail: wardrobeDressingImg,
   commercialJoinery: assetImage15,
+  birminghamPoster: assetAzaBirminghamPoster,
+};
+
+export const KITCHEN_MEDIA = {
+  heroOakKitchen: heroKitchenImg,
+  craftReedDresser: craftKitchenImg,
+  pocketPantry: kitchenPantryImg,
+  installationAbout: assetAboutImg,
+  cashmereUShape: assetImage1,
+  graphiteGlossGalley: assetImage2,
+  stoneShakerLarder: assetImage3,
+  ivoryTimberPeninsula: assetImage7,
+  whiteGlossOakIsland: assetImage8,
+  lightGreyTwinOvens: assetImage9,
+  compactWhiteTimber: assetImage10,
+  doveGreyGlazed: assetImage11,
+  greyShakerPendant: assetImage12,
+  utilityOpenShelving: assetImage13,
+  matteSlateBlue: assetPortfolio4,
+  concreteTextured: assetPortfolio5,
+  pebbleGlossSubway: assetPortfolio6,
+  anthraciteHandleless: assetKitchenAnthracite,
+  taupeVaulted: assetKitchenTaupeVaulted,
+  sageShaker: assetKitchenSageShaker,
+  greyUtilityRun: assetKitchenGreyUtility,
+  concreteLShape: assetKitchenConcreteL,
 };
 
 export const HOME_FEATURED_PRODUCTS: (ProductGalleryItem & { route: PageRoute })[] = [
@@ -200,6 +255,47 @@ export const HOME_FEATURED_PRODUCTS: (ProductGalleryItem & { route: PageRoute })
     imageAlt: 'Bright living room with asymmetric fluted walnut and limestone fireplace media wall',
     route: '/media-walls',
   },
+  {
+    id: 'home-prod-sage-shaker',
+    title: 'Sage Green Shaker & American Fridge Run',
+    styleTag: 'Kitchens · Shaker Range',
+    filterGroup: 'Kitchens',
+    finishSummary: 'Matte Sage Shaker · Matte Black Hardware · Marble-Effect Tops',
+    description:
+      'L-shaped sage green shaker kitchen housing a tall American fridge-freezer, oven & microwave tower, and sliding patio doors. Toggle below to preview under-cabinet LEDs.',
+    image: assetKitchenSageShaker,
+    imageAlt: 'Sage green fitted shaker kitchen in natural daylight with under-cabinet LED lights off',
+    primaryLabel: 'Lights Off · Day',
+    alternateImage: assetKitchenSageShakerAlt,
+    alternateImageAlt: 'Sage green fitted shaker kitchen with warm under-cabinet LED strip lighting and ceiling spotlights switched on',
+    alternateLabel: 'Lights On · LEDs',
+    catalogBadge: 'Customisable in 20+ colours & finishes',
+    route: '/kitchens',
+  },
+  {
+    id: 'home-prod-wardrobe-dressing-tv',
+    title: 'Backlit Open Dressing Suite & TV Alcove',
+    styleTag: 'Wardrobes · Dressing Room Fit-Out',
+    filterGroup: 'Wardrobes',
+    finishSummary: 'Warm Backlit Hanging Bays · Soft-Close Drawers · Integrated TV',
+    description:
+      'Full-wall bespoke dressing cabinetry featuring illuminated garment bays, open folded-knitwear niches, lower drawers, and central TV space.',
+    image: assetWardrobeDressingTv,
+    imageAlt: 'Custom backlit open wardrobe wall with hanging bays, drawers, and recessed TV niche',
+    route: '/wardrobes',
+  },
+  {
+    id: 'home-prod-media-slatted-vitrine',
+    title: 'Slatted Timber Media Wall & Dark Bronze Vitrine',
+    styleTag: 'Media Walls · Illuminated Display',
+    filterGroup: 'Media Walls',
+    finishSummary: 'Vertical Oak Slats · Tinted Glass Vitrine · Low Handleless Base',
+    description:
+      'Vertical backlit slatted panelling integrated seamlessly beside a tinted glazed display cabinet and clean handleless low base storage.',
+    image: assetMediaWallSlattedVitrine,
+    imageAlt: 'Living room media wall with illuminated slatted timber panelling and dark glazed vitrine cabinet',
+    route: '/media-walls',
+  },
 ];
 
 export const PLACEHOLDER_BUSINESS_INFO = {
@@ -215,7 +311,7 @@ export const PLACEHOLDER_BUSINESS_INFO = {
   effectiveDate: '[Placeholder: Policy Effective Date]',
 };
 
-export const PAGE_SEO: Record<PageRoute, PageSEO> = {
+export const PAGE_SEO: Record<Exclude<PageRoute, BrandInstallationRoute>, PageSEO> = {
   '/': {
     title: 'AZA Kitchens & Bedrooms | Bespoke Fitted Interiors',
     description:
@@ -509,6 +605,70 @@ const KITCHEN_GALLERY_ITEMS: ProductGalleryItem[] = [
     image: assetImage13,
     imageAlt: 'Utility kitchenette with grey framed upper open shelving and white base doors',
   },
+  {
+    id: 'kit-anthracite-handleless',
+    title: 'Modern Charcoal Handleless Kitchen',
+    styleTag: 'Handleless J-Pull · Matte Charcoal · Under-Cabinet LED',
+    filterGroup: 'Modern & Gloss',
+    finishSummary: 'Warm Under-Cabinet LEDs · Integrated Fridge Housing · Herringbone Oak Floor',
+    description:
+      'Matte anthracite handleless L-shaped range combining a tall integrated fridge-freezer housing, white marble-effect surfaces, induction hob, built-in oven, and freestanding laundry bay.',
+    image: assetKitchenAnthracite,
+    imageAlt: 'Matte charcoal handleless L-shaped kitchen with warm under-cabinet LED strip lighting and herringbone oak floor',
+    catalogBadge: 'Customisable in 20+ colours & finishes',
+  },
+  {
+    id: 'kit-taupe-vaulted',
+    title: 'Cashmere & Concrete Handleless Kitchen',
+    styleTag: 'Handleless Profile · Warm Cashmere · Dark Grey Rails',
+    filterGroup: 'Modern & Gloss',
+    finishSummary: 'Vaulted Skylight Ceiling · Concrete-Grey Tops · Navy Accent Wall',
+    description:
+      'Taupe/cashmere handleless profile range beneath a vaulted spotlight ceiling with dark grey grip rails, concrete-grey worktops, gas hob, chimney hood, and herringbone floor.',
+    image: assetKitchenTaupeVaulted,
+    imageAlt: 'Cashmere taupe handleless kitchen with dark grey rail profiles and concrete worktops in a vaulted extension',
+    catalogBadge: 'Customisable in 20+ colours & finishes',
+  },
+  {
+    id: 'kit-sage-shaker',
+    title: 'Sage Green Shaker Kitchen',
+    styleTag: 'Shaker Range · Matte Sage Green · Matte Black Hardware',
+    filterGroup: 'Shaker & Pantry',
+    finishSummary: 'American Fridge Housing · Eye-Level Oven Stack · Marble-Effect Tops',
+    description:
+      'L-shaped sage green shaker kitchen with tall oven and microwave housing, 4-burner gas hob, integrated extractor, and patio garden doors. Use the toggle to compare natural daylight against evening LED lighting.',
+    image: assetKitchenSageShaker,
+    imageAlt: 'Sage green fitted shaker kitchen in ambient natural daylight without under-cabinet lighting',
+    primaryLabel: 'Lights Off · Day',
+    alternateImage: assetKitchenSageShakerAlt,
+    alternateImageAlt: 'Sage green fitted shaker kitchen with warm under-cabinet LEDs and recessed ceiling spotlights turned on',
+    alternateLabel: 'Lights On · LEDs',
+    catalogBadge: 'Customisable in 20+ colours & finishes',
+  },
+  {
+    id: 'kit-concrete-lshape',
+    title: 'Urban Concrete-Grey Matte Kitchen',
+    styleTag: 'Textured Slab · Concrete Grey · Black Bar Handles',
+    filterGroup: 'Modern & Gloss',
+    finishSummary: 'Marble-Effect Worktop · Black Composite Sink · Electric Hob',
+    description:
+      'Clean-lined L-shaped concrete-grey matte slab range paired with bright veined marble-effect worktops, black tapware, built-in oven, black angled hood, and light oak flooring.',
+    image: assetKitchenConcreteL,
+    imageAlt: 'Urban concrete-grey matte L-shaped kitchen with black bar handles, veined worktop, and angled extractor',
+    catalogBadge: 'Customisable in 20+ colours & finishes',
+  },
+  {
+    id: 'kit-grey-utility-run',
+    title: 'Compact Straight-Run Grey Shaker Kitchen',
+    styleTag: 'Shaker Range · Light Matte Grey · Black Granite Top',
+    filterGroup: 'Islands & Utility',
+    finishSummary: 'Single-Wall Galley · Breakfast Bar Return · Freestanding Cooker',
+    description:
+      'Space-efficient light grey shaker kitchen run designed for compact homes, rentals, or utility rooms with black granite-effect tops, breakfast bar leg overhang, and wood flooring.',
+    image: assetKitchenGreyUtility,
+    imageAlt: 'Single-wall light grey shaker kitchen with black hardware and granite-effect breakfast bar top',
+    catalogBadge: 'Customisable in 20+ colours & finishes',
+  },
 ];
 
 const BEDROOM_GALLERY_ITEMS: ProductGalleryItem[] = [
@@ -577,6 +737,18 @@ const BEDROOM_GALLERY_ITEMS: ProductGalleryItem[] = [
       'Full-wall fitted bedroom storage integrating an illuminated dressing table alcove cleanly between matching wardrobe towers.',
     image: craftWardrobeImg,
     imageAlt: 'Matte almond fitted bedroom cabinetry with vertical timber handles and lit dressing alcove',
+  },
+  {
+    id: 'bed-cream-corner-neutral',
+    title: 'Ivory Classic Fitted Bedroom & Over-Bed Storage',
+    styleTag: 'Fitted Hinged & Bridge · Warm Ivory/Cream · Monochrome Styling',
+    filterGroup: 'Over-Bed & Alcoves',
+    finishSummary: 'L-Shaped Corner Fit · Continuous Bridge Cupboards · Bedside Pedestals',
+    description:
+      'Clean monochrome fitted bedroom suite uniting floor-to-ceiling ivory hinged wardrobes, seamless over-bed bridge storage, brushed silver handles, and matching bedside chest drawers.',
+    image: assetBedroomCreamNeutral,
+    imageAlt: 'Ivory and cream classic fitted bedroom wardrobe with overhead bridge cupboards and matching beige bedspread',
+    catalogBadge: 'Customisable in 20+ colours & finishes',
   },
 ];
 
@@ -658,6 +830,30 @@ const WARDROBE_GALLERY_ITEMS: ProductGalleryItem[] = [
     image: heroWardrobeImg,
     imageAlt: 'Walk-in honey oak wardrobe with warm illuminated open shelves and drawer island',
   },
+  {
+    id: 'ward-open-dressing-tv',
+    title: 'Bespoke Walk-In Wardrobe & Dressing Room + TV',
+    styleTag: 'Design & Supply · Walk-In Dressing Room · LED Illumination',
+    filterGroup: 'Internal Fit-Outs',
+    finishSummary: 'Symmetrical Hanging Rails · Bottom Drawers · Central TV Console',
+    description:
+      'Custom open walk-in dressing room configuration pairing warm cream/off-white joinery with integrated vertical and shelf LED strips, hanging columns, folded-clothes cubbies, and a central TV wall.',
+    image: assetWardrobeDressingTv,
+    imageAlt: 'Bespoke open walk-in wardrobe and dressing room with backlit hanging bays, bottom drawers, and central TV console',
+    catalogBadge: 'Customisable in 20+ colours & finishes',
+  },
+  {
+    id: 'ward-three-bay-drawers',
+    title: 'Open Modular 3-Bay Fitted Wardrobe System',
+    styleTag: 'Design & Supply · Modular Open Closet · Crisp White',
+    filterGroup: 'Internal Fit-Outs',
+    finishSummary: 'Top Luggage Shelves · Chrome Hanging Rails · Twin 3-Drawer Banks',
+    description:
+      'Structured 3-bay open wardrobe build in crisp white offering top luggage shelves, double chrome hanging rails, central open shelving, and twin stacks of 3 recessed-handle drawers.',
+    image: assetWardrobeThreeBay,
+    imageAlt: 'Crisp white 3-bay open modular wardrobe system with chrome rails, shelving, and twin 3-drawer stacks',
+    catalogBadge: 'Customisable in 20+ colours & finishes',
+  },
 ];
 
 const MEDIA_WALL_GALLERY_ITEMS: ProductGalleryItem[] = [
@@ -715,6 +911,17 @@ const MEDIA_WALL_GALLERY_ITEMS: ProductGalleryItem[] = [
       'Custom slatted architectural panelling paired with multi-bay wall shelving—adaptable for expansive media walls, study libraries, or commercial fit-outs.',
     image: assetImage15,
     imageAlt: 'Bespoke slatted front panelling and extensive white fitted wall shelving installation',
+  },
+  {
+    id: 'mw-slatted-vitrine',
+    title: 'Backlit Slatted TV Wall & Dark Bronze Vitrine',
+    styleTag: 'Media Wall · Vertical Slats · Tinted Glass Display',
+    filterGroup: 'Hearth & Fluted',
+    finishSummary: 'Recessed Wall Lighting · Soundbar Niche · Handleless Low Cupboards',
+    description:
+      'Architectural living room media wall uniting vertical slatted oak panelling, concealed vertical LED channels, a dark bronze glazed display vitrine, and sleek low base storage.',
+    image: assetMediaWallSlattedVitrine,
+    imageAlt: 'Living room media wall with backlit slatted timber slats, soundbar bay, and dark bronze glass cabinet',
   },
 ];
 
@@ -789,15 +996,15 @@ export const SERVICE_PAGES: Record<'kitchens' | 'bedrooms' | 'wardrobes' | 'medi
   },
   bedrooms: {
     route: '/bedrooms',
-    title: 'Bedrooms',
-    eyebrow: 'Restful Bedroom Spaces',
-    headline: 'Calm, cohesive bedrooms tailored to your room architecture.',
-    lead: 'Create an uncluttered retreat where floor-to-ceiling wardrobes, angled loft-eaves joinery, over-bed bridging cupboards, and vanity alcoves share one harmonious finish.',
+    title: 'Bedroom Wardrobes',
+    eyebrow: 'Bedroom Wardrobes & Over-Bed Storage',
+    headline: 'Calm, cohesive fitted bedrooms tailored to your room architecture.',
+    lead: 'Create an uncluttered retreat where floor-to-ceiling hinged wardrobes, over-bed bridging cupboards, sloped loft-eaves joinery, and matching bedside chests share one harmonious finish.',
     heroImage: heroBedroomImg,
     heroAlt: 'Serene sunlit fitted bedroom with warm parchment cabinetry and floating oak nightstands',
     secondaryImage: bedroomLinenImg,
     secondaryAlt: 'Oatmeal matte floor-to-ceiling fitted bedroom wardrobes with fluted bronze glass display bay',
-    overviewHeading: 'Built around chimney breasts, sloped eaves, and natural light',
+    overviewHeading: 'Built around chimney breasts, bay windows, and natural light',
     overviewParagraphs: [
       'Freestanding furniture rarely uses full ceiling height and frequently leaves narrow dust-catching gaps beside chimney breasts, loft eaves, or alcoves. Made-to-measure bedroom cabinetry scribes cleanly to walls, sloping ceilings, skirting lines, and coving.',
       'Whether maximising an entire bedroom wall with over-bed bridging lockers, building tailored angled doors beneath attic pitched ceilings, or pairing mirrored sliding robes with fluted glass display bays, every millimetre works quietly in the background.',
@@ -841,25 +1048,25 @@ export const SERVICE_PAGES: Record<'kitchens' | 'bedrooms' | 'wardrobes' | 'medi
         highlights: ['Daylight reflection for brighter rooms', 'Smooth quiet floor-and-ceiling tracking', 'Integrated recessed dressing mirror lighting'],
       },
     ],
-    galleryHeading: 'Fitted Bedroom Installations & Configurations',
+    galleryHeading: 'Bedroom Wardrobe Style Catalog',
     galleryIntro:
-      'Filter between over-bed & alcove installations and loft-eaves or compact sliding bedroom suites.',
+      'Customisable in 20+ colours & finishes — filter across over-bed & hinged alcove systems or loft-eaves and sliding suites.',
     galleryFilters: ['All', 'Over-Bed & Alcoves', 'Loft & Sliding'],
     galleryItems: BEDROOM_GALLERY_ITEMS,
     materialConsiderations: [
-      { label: 'Calm Palette', detail: 'Matte graphite, parchment, warm oatmeal, cashmere, muted grey, charcoal, and light oak.' },
+      { label: 'Calm Palette', detail: 'Matte graphite, parchment, warm oatmeal, ivory cream, cashmere, charcoal, and light oak.' },
       { label: 'Low-Glare Matte Finishes', detail: 'Soft-touch matte surfaces diffuse natural daylight without harsh bedroom reflections.' },
       { label: 'Mirrored & Glazed Light Bounce', detail: 'Central mirror panels or fluted bronze glass displays expand daylight across the room.' },
-      { label: 'Warm Accent Lighting', detail: 'Discreet LED vanity niche strips and backlit perimeter wardrobe lighting.' },
+      { label: 'Warm Accent Lighting', detail: 'Discreet LED bridge spotlights, vanity niche strips, and backlit perimeter wardrobe lighting.' },
     ],
-    ctaHeading: 'Transform your bedroom storage',
-    ctaBody: 'Book a consultation to explore room layouts, calming colour palettes, and custom storage internals.',
+    ctaHeading: 'Book a free home measure in Birmingham',
+    ctaBody: 'Arrange an on-site bedroom measurement in Birmingham or across the Midlands to explore calm finishes and custom storage internals.',
   },
   wardrobes: {
     route: '/wardrobes',
-    title: 'Wardrobes',
-    eyebrow: 'Custom Wardrobes & Dressing Rooms',
-    headline: 'Wardrobes engineered around what you actually wear.',
+    title: 'Walk-In Wardrobes',
+    eyebrow: 'Walk-In Wardrobes & Dressing Rooms · Design & Supply Services',
+    headline: 'Walk-in wardrobes & dressing rooms engineered around what you wear.',
     lead: 'From compact mirrored sliding wardrobes and flush matte alcove fronts to walnut pull-out accessory drawers and custom-partitioned interiors, every bay matches your belongings.',
     heroImage: heroWardrobeImg,
     heroAlt: 'Luxury fitted walk-in wardrobe with honey oak interior shelving and central island drawers',
@@ -926,7 +1133,7 @@ export const SERVICE_PAGES: Record<'kitchens' | 'bedrooms' | 'wardrobes' | 'medi
   'media-walls': {
     route: '/media-walls',
     title: 'Media Walls',
-    eyebrow: 'Architectural Living Spaces',
+    eyebrow: 'Bespoke Living Room Media Walls · Design & Supply Services',
     headline: 'Bespoke media walls that conceal clutter and anchor the room.',
     lead: 'Designed to frame your screen, accommodate linear hearths or full-wall bookcases, and house generous low-level storage without visible cables.',
     heroImage: mediaWallFireplaceImg,
@@ -1458,6 +1665,439 @@ export const PROJECT_ITEMS: ProjectShowcaseItem[] = [
     ],
     image: assetImage15,
     imageAlt: 'Bespoke slatted front service counter and extensive fitted wall shelving',
+  },
+  {
+    id: 'proj-anthracite-handleless',
+    title: 'Anthracite Handleless & Under-Cabinet LED Kitchen',
+    category: 'Kitchens',
+    summary: 'Flush matte charcoal handleless kitchen featuring warm task strip lighting, black angled chimney extractor, built-in oven, and herringbone oak floor.',
+    layoutNote: 'L-Shape Handleless + Laundry Alcove',
+    finishPalette: 'Matte Anthracite · Light Veined Worktop · Warm Task LEDs',
+    joineryHighlights: [
+      'Continuous horizontal handleless shadow lines across base units',
+      'Warm recessed LED lighting along entire wall cabinet soffit',
+      'Integrated under-counter laundry appliance recess',
+    ],
+    image: assetKitchenAnthracite,
+    imageAlt: 'Anthracite matte handleless L-shaped kitchen with warm under-cabinet LEDs',
+  },
+  {
+    id: 'proj-taupe-vaulted',
+    title: 'Taupe Handleless Vaulted Extension Kitchen',
+    category: 'Kitchens',
+    summary: 'Open-plan rear extension kitchen in warm cashmere taupe handleless fronts set beneath a pitched ceiling and broad sliding garden patio doors.',
+    layoutNote: 'Vaulted Extension Wall & Return Run',
+    finishPalette: 'Warm Taupe Handleless · Grey Grip Rails · Concrete-Effect Top',
+    joineryHighlights: [
+      'True handleless rail profiles cut cleanly around corner return',
+      '5-burner gas hob centered beneath flush wall extractor',
+      'Seamless sightline flow onto rear garden patio sliders',
+    ],
+    image: assetKitchenTaupeVaulted,
+    imageAlt: 'Taupe handleless fitted kitchen installed inside a vaulted ceiling home extension',
+  },
+  {
+    id: 'proj-sage-shaker',
+    title: 'Sage Green Shaker & American Fridge Suite',
+    category: 'Kitchens',
+    summary: 'Muted sage green traditional shaker kitchen tailored around a tall American-style fridge-freezer, microwave/oven stack, and crisp marble-look tops.',
+    layoutNote: 'Tall Appliance Housing + Patio Wall',
+    finishPalette: 'Matte Sage Green · Matte Black Handles · Light Veined Countertop',
+    joineryHighlights: [
+      'Top-bridged housing wrapping wide side-by-side fridge-freezer',
+      'Eye-level built-in microwave and single oven tower',
+      'Coordinated timber-tone herringbone flooring through patio extension',
+    ],
+    image: assetKitchenSageShaker,
+    imageAlt: 'Sage green shaker fitted kitchen wrapping tall American fridge-freezer and built-in oven stack',
+  },
+  {
+    id: 'proj-concrete-lshape',
+    title: 'Concrete-Effect L-Shape & Veined Stone Kitchen',
+    category: 'Kitchens',
+    summary: 'Textured concrete-look slab fronts paired with dramatic marble-veined worktops, induction hob, matte black sink, and angled cooker hood.',
+    layoutNote: 'Compact Open-Plan L-Shape',
+    finishPalette: 'Textured Concrete Slab · Veined Marble Surface · Matte Black Hood',
+    joineryHighlights: [
+      'Clean mason’s mitre return connecting sink and cooking walls',
+      'Integrated under-counter built-in oven and three-drawer pack',
+      'Matched concrete wall cupboards flanking black chimney extractor',
+    ],
+    image: assetKitchenConcreteL,
+    imageAlt: 'Concrete-effect textured L-shaped kitchen with marble-veined countertop and induction hob',
+  },
+  {
+    id: 'proj-grey-utility-run',
+    title: 'Compact Matte Grey Shaker Galley & Utility',
+    category: 'Utility & Commercial',
+    summary: 'Straight matte grey shaker preparation and utility run topped with dark slate-look worktops, drainer sink, and gas cooking bay.',
+    layoutNote: 'Single-Wall Galley & Utility Run',
+    finishPalette: 'Matte Mid-Grey Shaker · Dark Slate Worktop · Brushed Pulls',
+    joineryHighlights: [
+      'Clean straight cabinetry alignment along compact utility wall',
+      'Full inset stainless steel sink and monobloc tap fitting',
+      'Matched upper wall cupboards for pantry and cleaning storage',
+    ],
+    image: assetKitchenGreyUtility,
+    imageAlt: 'Compact matte grey shaker galley kitchen run with dark worktop and stainless sink',
+  },
+  {
+    id: 'proj-cream-corner-bridge',
+    title: 'Cream L-Shaped Fitted Bedroom & Over-Bed Storage',
+    category: 'Bedrooms',
+    summary: 'Full-room cream L-shaped corner fitted bedroom combining seamless overhead bridge lockers with warm recessed LED spotlights above the headboard.',
+    layoutNote: 'Corner L-Shape + Over-Bed Bridge',
+    finishPalette: 'Warm Satin Cream · Warm Recessed LEDs · Brushed Steel Handles',
+    joineryHighlights: [
+      'Corner-turning full-height hanging tower beside bay window blinds',
+      'Matching bedside drawer chests flanking recessed bed zone',
+      'Continuous overhead cupboards capturing full ceiling height',
+    ],
+    image: assetBedroomCreamBridge,
+    imageAlt: 'Warm cream L-shaped fitted bedroom suite with over-bed bridging cupboards and backlit headboard',
+  },
+  {
+    id: 'proj-wardrobe-dressing-tv',
+    title: 'Backlit Open Dressing Wall & Recessed TV Niche',
+    category: 'Wardrobes',
+    summary: 'Custom dressing room elevation pairing illuminated vertical hanging columns, folded-garment cubes, handleless drawers, and a central TV wall.',
+    layoutNote: 'Open-Plan Dressing & Media Wall',
+    finishPalette: 'Warm Neutral Oak · Concealed Vertical LEDs · Matte Drawers',
+    joineryHighlights: [
+      'Integrated recessed LED strips illuminating left & right hanging bays',
+      'Central multi-tier open shelving columns flanking built-in screen space',
+      'Six continuous soft-close drawers along base elevation',
+    ],
+    image: assetWardrobeDressingTv,
+    imageAlt: 'Open-shelving backlit dressing wall with hanging bays, folded shelves, and integrated TV niche',
+  },
+  {
+    id: 'proj-wardrobe-three-bay-drawers',
+    title: 'Triple-Bay Open Wardrobe & Six-Drawer Carcass',
+    category: 'Wardrobes',
+    summary: 'Measured three-compartment wardrobe carcass with chrome hanging rails, six integrated soft-close drawers, central display shelves, and top boxes.',
+    layoutNote: 'Three-Bay Internal Build',
+    finishPalette: 'Crisp Matte White · Chrome Hanging Rails · Handleless Drawers',
+    joineryHighlights: [
+      'Two deep three-drawer stacks built cleanly beneath side hanging bays',
+      'Full-height top compartments sized for seasonal luggage & bedding',
+      'Dedicated central shelf tower for knitwear and footwear boxes',
+    ],
+    image: assetWardrobeThreeBay,
+    imageAlt: 'Three-bay internal fitted wardrobe carcass with chrome hanging rails and six drawers',
+  },
+  {
+    id: 'proj-media-slatted-vitrine',
+    title: 'Backlit Slatted Media Wall & Dark Bronze Vitrine',
+    category: 'Media Walls',
+    summary: 'Refined living room elevation blending vertical backlit oak slatting, soundbar housing, handleless base cupboards, and a dark bronze glass display cabinet.',
+    layoutNote: 'Asymmetric Slatted TV Wall + Glazed Tower',
+    finishPalette: 'Warm Oak Vertical Slats · Tinted Bronze Glass · White Matte Base',
+    joineryHighlights: [
+      'Vertical acoustic-look slatting washed with warm edge LEDs',
+      'Full-height aluminium-framed smoked glass display vitrine with internal lights',
+      'Recessed horizontal soundbar slot and handleless low cupboards',
+    ],
+    image: assetMediaWallSlattedVitrine,
+    imageAlt: 'Living room media wall featuring backlit slatted timber slats and smoked glass vitrine cabinet',
+  },
+];
+
+export const PROJECT_CASE_STUDIES: ProjectCaseStudy[] = [
+  {
+    id: 'cs-cream-fitted-bedroom',
+    title: 'Cream L-Shaped Fitted Bedroom & Over-Bed Storage — Birmingham',
+    subtitleTag: 'Case Study 01 · Bedroom Wardrobes & Over-Bed Bridge System',
+    badges: {
+      category: 'Bedroom Wardrobes',
+      layout: 'L-Shaped Corner + Over-Bed Bridge',
+      finish: 'Ivory / Cream Matte Slab · Brushed Steel',
+      services: 'Design, Supply & Full Installation',
+    },
+    challenge:
+      'Maximising full-height clothing and bedding storage around a bay-window bedroom without making the central bed zone feel enclosed or tight.',
+    solution:
+      'We planned a seamless L-shaped run of floor-to-ceiling cream hinged wardrobes connected via high-level over-bed bridging cupboards and matching bedside drawer chests. Soft recessed LED spotlights wash the headboard wall cleanly while keeping floor space open for a storage ottoman.',
+    specs: [
+      { label: 'Doors / Cabinetry', value: 'Ivory / cream matte slab hinged doors, scribes to walls & ceiling' },
+      { label: 'Configuration', value: 'L-shaped full-height corner bay + 4-door overhead bridge unit' },
+      { label: 'Handles & Lighting', value: 'Brushed silver bar handles & recessed warm bridge spotlights' },
+      { label: 'Storage Additions', value: 'Matching fitted bedside drawer chests & ceiling-height shelving' },
+    ],
+    coverImage: assetBedroomCreamBridge,
+    coverImageAlt:
+      'Cream L-shaped fitted wardrobes and over-bed bridge cupboards with warm LED spotlights switched on',
+    secondaryCoverImage: assetAzaBirminghamPoster,
+    secondaryCoverAlt:
+      'AZA Kitchen & Bedroom Birmingham fitted bedroom promotional showcase graphic',
+    videos: [
+      {
+        id: 'cs1-vid-2',
+        label: 'Walkthrough Video — Bay-Window & Corner Scale',
+        caption: 'On-site walkthrough showing bay-window clearance, brushed steel bar handles, and seamless L-shaped bridging alignment.',
+        videoSrc: video9Url,
+      },
+    ],
+  },
+  {
+    id: 'cs-concrete-grey-kitchen',
+    title: 'Compact Concrete-Grey Matte Kitchen (Design-to-Install) — Birmingham',
+    subtitleTag: 'Case Study 02 · Urban Concrete Slab Range',
+    badges: {
+      category: 'Kitchens',
+      layout: 'Compact L-Shaped Run',
+      finish: 'Concrete-Grey Matte Slab · Black Hardware',
+      services: 'Design, Supply & Full Installation',
+    },
+    challenge:
+      'Fitting full cooking, dishwashing, food preparation, and laundry capacity into a narrow compact room without darkening the interior.',
+    solution:
+      'We paired textured concrete-grey matte slab fronts with bright white marble-effect worktops to reflect natural window light across the worktop. Matte black D-bar handles, a black composite sink, and an angled black cooker hood create crisp cohesion alongside dedicated under-counter space for a washing machine.',
+    specs: [
+      { label: 'Doors / Cabinetry', value: 'Concrete-grey matte flat slab doors with colour-matched plinths' },
+      { label: 'Worktops & Sink', value: 'White veined marble-effect laminate worktops, black composite sink & swan-neck tap' },
+      { label: 'Handles & Extraction', value: 'Matte black D-bar handles & black angled chimney cooker hood' },
+      { label: 'Appliances Integrated', value: 'Built-in electric oven, 4-zone electric hob & under-counter laundry bay' },
+    ],
+    coverImage: assetKitchenConcreteL,
+    coverImageAlt:
+      'Finished vision of the compact concrete-grey matte L-shaped kitchen with light oak flooring and clean walls',
+    videos: [
+      {
+        id: 'cs2-vid-7',
+        label: 'Installation Sign-Off Walkthrough (Pre-Flooring Handover)',
+        caption: 'Real handover walkthrough recorded right after cabinet fitting prior to finished floor laying.',
+        videoSrc: video14Url,
+      },
+    ],
+  },
+  {
+    id: 'cs-luxury-cashmere-slim-shaker',
+    title: 'Luxury Cashmere Slim-Shaker Kitchen with Twin Ovens — Birmingham',
+    subtitleTag: 'Case Study 03 · Flagship Luxury Slim Shaker',
+    badges: {
+      category: 'Kitchens',
+      layout: 'Full Appliance Wall + Glazed Uppers',
+      finish: 'Cashmere Slim Shaker · Brushed Brass',
+      services: 'Design, Supply & Full Installation',
+    },
+    challenge:
+      'Creating a warm, architectural family kitchen offering extensive cold storage, twin cooking elevations, and backlit glassware display without crowding the room.',
+    solution:
+      'We engineered a floor-to-ceiling tall appliance wall housing twin built-in ovens plus an integrated microwave and coffee unit right beside a side-by-side American fridge-freezer. Upper glass-fronted display units, beige marble-effect worktops with full-height splashback, and a brushed brass swan-neck tap elevate the calm cashmere cabinetry.',
+    specs: [
+      { label: 'Doors / Cabinetry', value: 'Cashmere slim-frame Shaker doors & glazed wall display cupboards' },
+      { label: 'Worktops / Splashback', value: 'Beige marble-effect stone surfaces & continuous full-height splashback' },
+      { label: 'Handles & Tapware', value: 'Brushed brass handles & brass swan-neck mixer tap' },
+      { label: 'Appliances Integrated', value: 'Twin ovens, integrated microwave/coffee unit, side-by-side fridge-freezer, 5-burner gas hob & black hood' },
+    ],
+    videos: [
+      {
+        id: 'cs3-vid-6',
+        label: 'Flagship Walkthrough — Tall Appliance Bank & Glazed Cabinets',
+        caption: 'Complete walkthrough of the installed tall oven, microwave, and American fridge wall.',
+        videoSrc: video13Url,
+      },
+    ],
+  },
+  {
+    id: 'cs-sage-shaker-kitchen',
+    title: 'Sage Green Shaker Kitchen with Brushed Brass — Birmingham',
+    subtitleTag: 'Case Study 04 · Traditional & Modern Shaker Styles',
+    badges: {
+      category: 'Kitchens',
+      layout: 'L-Shaped Run + Tall Appliance Tower',
+      finish: 'Matte Sage Green Shaker · Brass or Black',
+      services: 'Design, Supply & Full Installation',
+    },
+    challenge:
+      'Delivering timeless Shaker warmth in an everyday family room while cleanly housing a wide stainless American fridge-freezer, stacked ovens, and freestanding laundry.',
+    solution:
+      'Deep sage green Shaker cabinetry frames an eye-level oven and microwave tower beside tall side-by-side refrigeration, paired with marble-effect tops and white square tiling. As shown in our Style Catalog, the same layout can also be specified with matte black hardware and warm under-cabinet LED strips.',
+    specs: [
+      { label: 'Doors / Cabinetry', value: 'Matte sage green framed Shaker doors with tall fridge bridge framing' },
+      { label: 'Worktops / Splashback', value: 'White marble-effect worktops with white square tiled backsplash' },
+      { label: 'Handles & Hardware', value: 'Brushed brass bar handles (also available in matte black + under-cabinet LEDs)' },
+      { label: 'Appliances Integrated', value: 'Tall stainless American fridge-freezer, eye-level oven & microwave tower, 4-burner gas hob, concealed hood & under-window washing machine' },
+    ],
+    coverImage: assetKitchenSageShaker,
+    coverImageAlt:
+      'Sage green Shaker kitchen catalog variation with matte black hardware (toggle shows LED lighting on)',
+    alternateToggleImage: assetKitchenSageShakerAlt,
+    alternateToggleAlt:
+      'Sage green Shaker kitchen variation with warm under-cabinet LED strip lighting and spotlights turned on',
+    videos: [
+      {
+        id: 'cs4-vid-8',
+        label: 'Primary Walkthrough — Sage Green & Brushed Brass Fit-Out',
+        caption: 'Clean finished room showing American fridge-freezer surround, eye-level oven stack, and brass accents.',
+        videoSrc: video7Url,
+      },
+      {
+        id: 'cs4-vid-5',
+        label: 'Secondary Real-Home Showcase — Sage Shaker with Silver Handles',
+        caption: 'Captured immediately upon fitting completion (note protective film still on the angled extractor hood) showing freestanding laundry and silver bar handles.',
+        videoSrc: video12Url,
+      },
+    ],
+  },
+  {
+    id: 'cs-ushaped-cashmere-feature-kitchens',
+    title: 'U-Shaped Cashmere Handleless & Feature-Splashback Kitchens — Birmingham',
+    subtitleTag: 'Case Study 05 · Handleless Gloss & Bespoke Glass Splashback',
+    badges: {
+      category: 'Kitchens',
+      layout: 'U-Shaped Peninsula Layouts',
+      finish: 'Cashmere High-Gloss / Matte Slab',
+      services: 'Design, Supply & Full Installation',
+    },
+    challenge:
+      'Introducing sociable peninsula seating, rich surface contrast, and a distinctive focal point behind the cooker across two U-shaped family rooms.',
+    solution:
+      'In our cashmere handleless project, dark concrete-effect laminate tops wrap into a breakfast peninsula beneath a bright overhead skylight and split-face stone backsplash. In our matte cashmere bar-handle project, white veined marble counters meet an emerald/teal and gold abstract glass splashback behind the 4-burner hob.',
+    specs: [
+      { label: 'Doors / Cabinetry', value: 'U-shaped cashmere/stone handleless gloss OR matte cashmere with steel bar handles' },
+      { label: 'Worktops / Splashback', value: 'Dark concrete-effect peninsula & split-face stone OR white marble & emerald-gold glass feature splashback' },
+      { label: 'Architectural Details', value: 'Skylight ceiling illumination & peninsula overhang seating' },
+      { label: 'Appliances Integrated', value: '5-burner or 4-burner gas hobs, black chimney hoods, built-in ovens & stainless steel sink' },
+    ],
+    videos: [
+      {
+        id: 'cs5-vid-1',
+        label: 'Video Walkthrough A — High-Gloss Cashmere Peninsula & Skylight',
+        caption: 'Captured immediately upon fitting completion (protective film still visible on the peninsula end panel).',
+        videoSrc: video8Url,
+      },
+      {
+        id: 'cs5-vid-4',
+        label: 'Video Walkthrough B — Matte Cashmere & Emerald Glass Splashback',
+        caption: 'Real finished U-shaped kitchen pairing brushed steel handles with an emerald/teal and gold hob feature splashback.',
+        videoSrc: video11Url,
+      },
+    ],
+  },
+];
+
+export const INSTALLATION_VIDEOS: VideoShowcaseItem[] = [
+  {
+    id: 'vid-6',
+    title: 'Luxury Cashmere Slim-Shaker Kitchen & Double Oven Wall',
+    category: 'Kitchens',
+    duration: '0:15',
+    orientation: 'portrait',
+    summary: 'Flagship walkthrough of a luxury cashmere slim-shaker kitchen featuring tall double ovens, built-in microwave/coffee unit, side-by-side fridge-freezer, and upper glazed cabinets.',
+    finishPalette: 'Cashmere Slim Shaker · Brushed Brass · Beige Marble Surfaces',
+    videoSrc: video13Url,
+  },
+  {
+    id: 'vid-8',
+    title: 'Sage Green Shaker Kitchen with Brushed Brass Accents',
+    category: 'Kitchens',
+    duration: '0:45',
+    orientation: 'portrait',
+    summary: 'Clean finished L-shaped sage green shaker kitchen housing a stainless American fridge-freezer, eye-level oven and microwave tower, gas hob, concealed hood, and under-window washing machine.',
+    finishPalette: 'Matte Sage Shaker · Brushed Brass · White Square Tiles',
+    videoSrc: video7Url,
+  },
+  {
+    id: 'vid-2',
+    title: 'Cream L-Shaped Fitted Bedroom & Over-Bed Bridge System',
+    category: 'Bedrooms',
+    duration: '0:48',
+    orientation: 'landscape',
+    summary: 'On-site walkthrough of a floor-to-ceiling cream fitted bedroom with L-shaped robes, over-bed bridging cupboards, brushed silver bar handles, matching bedside chests, and bay window.',
+    finishPalette: 'Satin Cream Slab · Brushed Silver Pulls · Bay Window Suite',
+    videoSrc: video9Url,
+  },
+  {
+    id: 'vid-4',
+    title: 'Matte Cashmere Kitchen & Emerald Glass Feature Splashback',
+    category: 'Kitchens',
+    duration: '0:50',
+    orientation: 'landscape',
+    summary: 'U-shaped matte light-grey/cashmere kitchen with brushed steel bar handles, veined marble tops, and a striking emerald/teal and gold glass splashback behind the 4-burner hob.',
+    finishPalette: 'Matte Cashmere · Emerald & Gold Glass Splashback · Steel Pulls',
+    videoSrc: video11Url,
+  },
+  {
+    id: 'vid-1',
+    title: 'High-Gloss Cashmere Handleless Peninsula Kitchen (Freshly Fitted)',
+    category: 'Kitchens',
+    duration: '0:59',
+    orientation: 'portrait',
+    summary: 'Captured immediately upon fitting completion (protective film still visible on peninsula end panel). Features dark grey concrete tops, split-face stone splashback, 5-burner hob, and skylight.',
+    finishPalette: 'Cashmere High-Gloss Handleless · Dark Concrete Top · Skylight',
+    videoSrc: video8Url,
+  },
+  {
+    id: 'vid-5',
+    title: 'Sage Green Shaker Lived-In Kitchen & Laundry Space (Handover)',
+    category: 'Kitchens',
+    duration: '0:38',
+    orientation: 'portrait',
+    summary: 'Captured immediately upon fitting completion (protective blue wrap still on extractor hood). L-shaped sage Shaker cabinetry with silver bar handles, marble-effect tops, and washing machine.',
+    finishPalette: 'Matte Sage Shaker · Silver Bar Handles · Marble-Effect Worktop',
+    videoSrc: video12Url,
+  },
+  {
+    id: 'vid-7',
+    title: 'Compact Concrete-Grey Matte Kitchen (Before Flooring Handover)',
+    category: 'Kitchens',
+    duration: '0:07',
+    orientation: 'landscape',
+    summary: 'Installation sign-off walkthrough paired with our Design-to-Install visualization: concrete-grey matte slab doors, black bar handles, white marble worktops, black sink & electric hob.',
+    finishPalette: 'Concrete-Grey Matte Slab · Black Hardware · Pre-Flooring Handover',
+    videoSrc: video14Url,
+  },
+  {
+    id: 'vid-port-3',
+    title: 'Extended Cashmere Shaker Kitchen & Timber Peninsula',
+    category: 'Kitchens',
+    duration: '1:51',
+    orientation: 'landscape',
+    summary: 'End-to-end tour of a generous shaker kitchen featuring curved timber peninsula return, double larder cupboards, American fridge wall, and patterned oak floor.',
+    finishPalette: 'Cashmere Shaker · Warm Timber Worktop · Full Larder Run',
+    videoSrc: video3Url,
+  },
+  {
+    id: 'vid-port-4',
+    title: 'Six-Door Woodgrain Floor-to-Ceiling Wardrobe',
+    category: 'Wardrobes',
+    duration: '0:49',
+    orientation: 'landscape',
+    summary: 'Wall-to-wall textured woodgrain six-door hinged wardrobe scribed cleanly across a bedroom alcove with long brushed stainless handles.',
+    finishPalette: 'Natural Driftwood Grain · Full-Height Hinged Doors · Steel Handles',
+    videoSrc: video4Url,
+  },
+  {
+    id: 'vid-port-5',
+    title: 'Cream Gloss L-Shape Kitchen & Tall Oven Stack',
+    category: 'Kitchens',
+    duration: '0:21',
+    orientation: 'landscape',
+    summary: 'Walkthrough of a gleaming cream gloss L-shaped kitchen paired with black glass splashbacks, tall integrated oven and microwave tower, and herringbone floor.',
+    finishPalette: 'Cream High Gloss · Black Glass Splashback · Dark Stone Tops',
+    videoSrc: video5Url,
+  },
+  {
+    id: 'vid-port-6',
+    title: 'Charcoal Shaker Island & Tall Oven Kitchen Fit-Out',
+    category: 'Kitchens',
+    duration: '0:31',
+    orientation: 'landscape',
+    summary: 'Rich matte charcoal shaker cabinetry with brushed brass hardware, contrasting white marble-effect island, and tall double oven & larder column.',
+    finishPalette: 'Matte Charcoal Shaker · Brushed Brass Knobs · White Island',
+    videoSrc: video6Url,
+  },
+  {
+    id: 'vid-port-2',
+    title: 'High-Gloss Cream & Grey Tiled Galley Kitchen',
+    category: 'Kitchens',
+    duration: '0:53',
+    orientation: 'portrait',
+    summary: 'Bright glossy cream wall and drawer units fitted cleanly alongside grey marble wall tiling, matte dark concrete counters, and a curved black glass hood.',
+    finishPalette: 'Cream High Gloss · Grey Marbled Wall Tile · Black Glass Hood',
+    videoSrc: video2Url,
   },
 ];
 

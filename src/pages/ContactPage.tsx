@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { MapPin, Phone, Mail, Clock, MessageCircle } from 'lucide-react';
 import { ConsultationForm } from '../components/ConsultationForm';
 import { SocialLinksRow } from '../components/SocialIcons';
+import { StudioLocationMap } from '../components/StudioLocationMap';
 import { CONTACT_INFO, PLACEHOLDER_BUSINESS_INFO } from '../data/siteData';
 
 type EnquiryMode = 'consultation' | 'general';
@@ -171,6 +172,17 @@ export const ContactPage: React.FC = () => {
           )}
         </div>
       </div>
+
+      {/* Interactive Birmingham Location Map */}
+      <section aria-labelledby="contact-map-heading" className="space-y-4 pt-4">
+        <div className="space-y-1.5">
+          <p className="text-xs font-medium text-[#9A5B13] tracking-wide">Location &amp; Directions</p>
+          <h2 id="contact-map-heading" className="font-display text-2xl sm:text-3xl font-semibold text-[#1C1917]">
+            Our Birmingham Base &amp; Midlands Service Coverage
+          </h2>
+        </div>
+        <StudioLocationMap compact />
+      </section>
     </div>
   );
 };

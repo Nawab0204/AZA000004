@@ -10,10 +10,16 @@ import { AboutPage } from './pages/AboutPage';
 import { FaqsPage } from './pages/FaqsPage';
 import { ContactPage } from './pages/ContactPage';
 import { LegalPage } from './pages/LegalPages';
-import { BRAND_NAME, FAQ_ITEMS, PAGE_SEO } from './data/siteData';
-import type { PageRoute } from './types';
+import { BrandInstallationPage } from './pages/BrandInstallationPage';
+import { BRAND_NAME, CONTACT_INFO, FAQ_ITEMS, PAGE_SEO, SOCIAL_LINKS } from './data/siteData';
+import {
+  BRAND_PAGES_BY_ROUTE,
+  BRAND_ROUTE_SET,
+  BRAND_SEO_MAP,
+} from './data/brandPagesData';
+import type { BrandInstallationRoute, PageRoute, PageSEO } from './types';
 
-const VALID_ROUTES = new Set<PageRoute>([
+const CORE_ROUTES: PageRoute[] = [
   '/',
   '/kitchens',
   '/bedrooms',
@@ -27,7 +33,9 @@ const VALID_ROUTES = new Set<PageRoute>([
   '/cookie-policy',
   '/terms-and-conditions',
   '/warranty',
-]);
+];
+
+const VALID_ROUTES = new Set<PageRoute>([...CORE_ROUTES, ...BRAND_ROUTE_SET]);
 
 function normalizePath(pathname: string): PageRoute {
   const cleaned = pathname.replace(/\/+$/, '') || '/';
@@ -37,7 +45,19 @@ function normalizePath(pathname: string): PageRoute {
   return '/';
 }
 
-function updateMetaTag(selector: string, content: string, attrName: 'name' | 'property' = 'name', attrVal?: string) {
+function getSeoForRoute(route: PageRoute): PageSEO {
+  if (BRAND_ROUTE_SET.has(route as BrandInstallationRoute)) {
+    return BRAND_SEO_MAP[route as BrandInstallationRoute];
+  }
+  return PAGE_SEO[route as Exclude<PageRoute, BrandInstallationRoute>];
+}
+
+function updateMetaTag(
+  selector: string,
+  content: string,
+  attrName: 'name' | 'property' = 'name',
+  attrVal?: string
+) {
   let tag = document.querySelector<HTMLMetaElement>(selector);
   if (!tag && attrVal) {
     tag = document.createElement('meta');
@@ -53,12 +73,14 @@ export const App: React.FC = () => {
   const [currentRoute, setCurrentRoute] = useState<PageRoute>(() =>
     normalizePath(window.location.pathname)
   );
+  const [quotaExceeded, setQuotaExceeded] = useState(false);
 
   const navigate = useCallback((route: PageRoute) => {
-    if (window.location.pathname !== route) {
-      window.history.pushState({ route }, '', route);
+    const cleanTarget = route === '/' ? '/' : route.replace(/\/+$/, '');
+    if (window.location.pathname !== cleanTarget) {
+      window.history.pushState({ route: cleanTarget }, '', cleanTarget);
     }
-    setCurrentRoute(route);
+    setCurrentRoute(cleanTarget as PageRoute);
     window.scrollTo({ top: 0, behavior: 'auto' });
   }, []);
 
@@ -66,22 +88,32 @@ export const App: React.FC = () => {
     const handlePopState = () => {
       setCurrentRoute(normalizePath(window.location.pathname));
     };
+    const handleQuotaExceeded = () => {
+      setQuotaExceeded(true);
+    };
     window.addEventListener('popstate', handlePopState);
-    return () => window.removeEventListener('popstate', handlePopState);
+    window.addEventListener('gmp-quota-exceeded', handleQuotaExceeded);
+    return () => {
+      window.removeEventListener('popstate', handlePopState);
+      window.removeEventListener('gmp-quota-exceeded', handleQuotaExceeded);
+    };
   }, []);
 
-  // Sync dynamic SEO page titles, descriptions, canonical URLs, and structured JSON-LD
+  // Sync dynamic SEO titles, descriptions, canonical URLs, OpenGraph, and Schema.org @graph
   useEffect(() => {
-    const seo = PAGE_SEO[currentRoute];
+    const seo = getSeoForRoute(currentRoute);
     document.title = seo.title;
+
+    const origin = window.location.origin;
+    const canonicalUrl = origin + (currentRoute === '/' ? '/' : currentRoute);
 
     updateMetaTag('meta[name="description"]', seo.description, 'name', 'description');
     updateMetaTag('meta[property="og:title"]', seo.title, 'property', 'og:title');
     updateMetaTag('meta[property="og:description"]', seo.description, 'property', 'og:description');
+    updateMetaTag('meta[property="og:url"]', canonicalUrl, 'property', 'og:url');
     updateMetaTag('meta[name="twitter:title"]', seo.title, 'name', 'twitter:title');
     updateMetaTag('meta[name="twitter:description"]', seo.description, 'name', 'twitter:description');
 
-    const canonicalUrl = window.location.origin + currentRoute;
     let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!canonical) {
       canonical = document.createElement('link');
@@ -90,7 +122,6 @@ export const App: React.FC = () => {
     }
     canonical.setAttribute('href', canonicalUrl);
 
-    // Structured Data (Schema.org) without any invented claims
     const schemaId = 'aza-structured-data';
     let scriptEl = document.getElementById(schemaId) as HTMLScriptElement | null;
     if (!scriptEl) {
@@ -100,38 +131,156 @@ export const App: React.FC = () => {
       document.head.appendChild(scriptEl);
     }
 
-    const structuredData =
-      currentRoute === '/faqs'
-        ? {
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            name: seo.title,
-            description: seo.description,
-            mainEntity: FAQ_ITEMS.map((item) => ({
-              '@type': 'Question',
-              name: item.question,
-              acceptedAnswer: {
-                '@type': 'Answer',
-                text: item.answer,
-              },
-            })),
-          }
-        : {
-            '@context': 'https://schema.org',
-            '@type': seo.schemaType ?? 'WebPage',
-            name: seo.title,
-            description: seo.description,
-            url: canonicalUrl,
-            publisher: {
-              '@type': 'Organization',
-              name: BRAND_NAME,
-            },
-          };
+    const isBrandRoute = BRAND_ROUTE_SET.has(currentRoute as BrandInstallationRoute);
+    const brandData = isBrandRoute
+      ? BRAND_PAGES_BY_ROUTE[currentRoute as BrandInstallationRoute]
+      : null;
 
-    scriptEl.textContent = JSON.stringify(structuredData);
+    const businessId = `${origin}/#business`;
+
+    const graphNodes: Record<string, unknown>[] = [
+      {
+        '@type': 'WebSite',
+        '@id': `${origin}/#website`,
+        url: origin,
+        name: BRAND_NAME,
+      },
+      {
+        '@type': 'HomeAndConstructionBusiness',
+        '@id': businessId,
+        name: BRAND_NAME,
+        url: origin,
+        telephone: '+447883758995',
+        email: CONTACT_INFO.email,
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Birmingham',
+          addressRegion: 'West Midlands',
+          addressCountry: 'GB',
+        },
+        areaServed: [
+          'Birmingham',
+          'Solihull',
+          'Sutton Coldfield',
+          'Wolverhampton',
+          'Walsall',
+          'Coventry',
+          'West Midlands',
+        ],
+        sameAs: [
+          ...SOCIAL_LINKS.map((s) => s.url),
+          'https://share.google/fXCYULYnfRZOshs4C',
+        ],
+      },
+      {
+        '@type': seo.schemaType === 'Service' ? 'WebPage' : seo.schemaType ?? 'WebPage',
+        '@id': `${canonicalUrl}#webpage`,
+        url: canonicalUrl,
+        name: seo.title,
+        description: seo.description,
+        isPartOf: { '@id': `${origin}/#website` },
+        about: { '@id': businessId },
+      },
+    ];
+
+    // BreadcrumbList for interior routes
+    if (currentRoute !== '/') {
+      const items: { '@type': string; position: number; name: string; item: string }[] = [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: `${origin}/`,
+        },
+      ];
+
+      if (brandData) {
+        items.push({
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Kitchens',
+          item: `${origin}/kitchens`,
+        });
+        items.push({
+          '@type': 'ListItem',
+          position: 3,
+          name: `${brandData.brandName} Kitchen Installation`,
+          item: canonicalUrl,
+        });
+      } else {
+        items.push({
+          '@type': 'ListItem',
+          position: 2,
+          name: seo.title.split('|')[0].trim(),
+          item: canonicalUrl,
+        });
+      }
+
+      graphNodes.push({
+        '@type': 'BreadcrumbList',
+        itemListElement: items,
+      });
+    }
+
+    // Service Schema on Kitchens & Brand Pages
+    if (currentRoute === '/kitchens' || brandData) {
+      graphNodes.push({
+        '@type': 'Service',
+        name: brandData
+          ? `${brandData.brandName} Kitchen Installation`
+          : 'Bespoke Fitted Kitchens & Kitchen Installation',
+        serviceType: brandData
+          ? `Independent kitchen installation for kitchens supplied by ${brandData.brandName}`
+          : 'Kitchen installation, cabinetry fitting, islands, worktops, and fitted interiors',
+        provider: { '@id': businessId },
+        areaServed: 'Birmingham and the Midlands',
+        description: seo.description,
+      });
+    }
+
+    // FAQPage Schema on /faqs and dedicated Brand Pages
+    if (currentRoute === '/faqs') {
+      graphNodes.push({
+        '@type': 'FAQPage',
+        mainEntity: FAQ_ITEMS.map((item) => ({
+          '@type': 'Question',
+          name: item.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.answer,
+          },
+        })),
+      });
+    } else if (brandData) {
+      graphNodes.push({
+        '@type': 'FAQPage',
+        mainEntity: brandData.faqs.map((faq) => ({
+          '@type': 'Question',
+          name: faq.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.answer,
+          },
+        })),
+      });
+    }
+
+    scriptEl.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': graphNodes,
+    });
   }, [currentRoute]);
 
   const renderPage = () => {
+    if (BRAND_ROUTE_SET.has(currentRoute as BrandInstallationRoute)) {
+      return (
+        <BrandInstallationPage
+          route={currentRoute as BrandInstallationRoute}
+          onNavigate={navigate}
+        />
+      );
+    }
+
     switch (currentRoute) {
       case '/':
         return <HomePage onNavigate={navigate} />;
@@ -156,11 +305,39 @@ export const App: React.FC = () => {
       case '/terms-and-conditions':
       case '/warranty':
         return <LegalPage route={currentRoute} onNavigate={navigate} />;
+      default:
+        return <HomePage onNavigate={navigate} />;
     }
   };
 
   return (
     <div className="min-h-screen flex flex-col bg-[#FAF8F5] text-[#1C1917]">
+      {quotaExceeded && (
+        <div
+          role="alert"
+          className="sticky top-0 z-50 bg-[#FFF8EB] border-b border-[#E5C99B] px-4 py-2.5 text-xs sm:text-sm text-[#1C1917] flex flex-wrap items-center justify-between gap-3"
+        >
+          <p className="leading-snug">
+            The free Google Maps Platform API key daily request quota has been reached for live review fetching.{' '}
+            <a
+              href="https://developers.google.com/maps/ai/ai-studio?utm_campaign=gmp_mcp_codeassist_v1_aistudio#quota_exceeded_errors"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[#9A5B13] underline underline-offset-2"
+            >
+              Learn more
+            </a>
+          </p>
+          <button
+            type="button"
+            onClick={() => setQuotaExceeded(false)}
+            className="px-3 py-1 bg-white border border-[#E5DFD7] rounded-md text-xs font-semibold hover:bg-[#F3EFEA] transition-colors"
+          >
+            Dismiss
+          </button>
+        </div>
+      )}
+
       <Navbar currentRoute={currentRoute} onNavigate={navigate} />
       <main className="flex-1">{renderPage()}</main>
       <Footer onNavigate={navigate} />
