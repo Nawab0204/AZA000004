@@ -22,6 +22,7 @@ import {
   CONTACT_INFO,
   FAQ_ITEMS,
   HOME_FEATURED_PRODUCTS,
+  PLACEHOLDER_BUSINESS_INFO,
   PROJECT_ITEMS,
   SERVICE_PAGES,
   STUDIO_IMAGES,
@@ -233,7 +234,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
       <BrandLogoSlider onNavigate={onNavigate} />
 
       {/* 4. Featured Room Collections (2x2 Architectural Grid) */}
-      <section className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+      <section
+        id="featured-collections"
+        className="scroll-mt-32 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24"
+      >
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div className="max-w-2xl space-y-3">
             <p className="text-xs font-medium text-[#9A5B13] tracking-wide">
@@ -449,7 +453,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
       <FinishExplorer onNavigate={onNavigate} />
 
       {/* 6. Why Choose Us + Our 4-Stage Installation Process */}
-      <section className="bg-[#F3EFEA] border-y border-[#E5DFD7]">
+      <section
+        id="installation-process"
+        className="scroll-mt-32 bg-[#F3EFEA] border-y border-[#E5DFD7]"
+      >
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 space-y-16">
           {/* Why Choose Us Row */}
           <div className="space-y-8">
@@ -544,7 +551,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
       <GoogleReviewsSection />
 
       {/* 8 & 9. Frequently Asked Questions + Service Areas */}
-      <section className="bg-[#F3EFEA] border-y border-[#E5DFD7]">
+      <section
+        id="service-areas"
+        className="scroll-mt-32 bg-[#F3EFEA] border-y border-[#E5DFD7]"
+      >
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             {/* FAQs Accordion */}
@@ -681,12 +691,18 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                   </a>
                 </dd>
               </div>
-              <div className="sm:col-span-2">
+              <div>
                 <dt className="text-xs text-[#57534E]">{CONTACT_INFO.emailLabel}</dt>
                 <dd className="font-semibold text-[#1C1917] mt-0.5">
                   <a href={CONTACT_INFO.emailHref} className="hover:text-[#9A5B13] transition-colors">
                     {CONTACT_INFO.email}
                   </a>
+                </dd>
+              </div>
+              <div>
+                <dt className="text-xs text-[#57534E]">Hours</dt>
+                <dd className="font-semibold text-[#1C1917] mt-0.5">
+                  {PLACEHOLDER_BUSINESS_INFO.openingHours}
                 </dd>
               </div>
             </dl>

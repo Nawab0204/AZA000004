@@ -190,7 +190,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               {CONTACT_INFO.studioLabel} & Enquiries
             </h2>
             <p className="text-sm sm:text-base text-[#57534E] leading-relaxed">
-              {CONTACT_INFO.intro} Unconfirmed legal and opening hour particulars remain marked as placeholders.
+              {CONTACT_INFO.intro}
             </p>
           </div>
 

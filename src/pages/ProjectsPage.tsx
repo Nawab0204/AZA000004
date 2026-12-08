@@ -339,7 +339,10 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onNavigate }) => {
       </section>
 
       {/* SECTION 2: All Real Site Walkthrough Videos */}
-      <section className="mt-20 pt-16 border-t border-[#E5DFD7] space-y-8">
+      <section
+        id="walkthrough-videos"
+        className="scroll-mt-32 mt-20 pt-16 border-t border-[#E5DFD7] space-y-8"
+      >
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div className="max-w-2xl space-y-3">
             <div className="inline-flex items-center gap-2 text-xs font-medium text-[#9A5B13] tracking-wide">
@@ -428,7 +431,10 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({ onNavigate }) => {
       </section>
 
       {/* SECTION 3: Full Completed Portfolio & Style Catalog Archive */}
-      <section className="mt-20 pt-16 border-t border-[#E5DFD7] space-y-8">
+      <section
+        id="portfolio-archive"
+        className="scroll-mt-32 mt-20 pt-16 border-t border-[#E5DFD7] space-y-8"
+      >
         <div className="max-w-3xl space-y-3">
           <p className="text-xs font-medium text-[#9A5B13] tracking-wide">
             Completed Rooms &amp; Style Catalog &middot; {visibleProjects.length} shown

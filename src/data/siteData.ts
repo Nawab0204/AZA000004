@@ -304,7 +304,7 @@ export const PLACEHOLDER_BUSINESS_INFO = {
   serviceRegion: 'Birmingham & across the Midlands',
   email: 'Info@azakitchens.uk',
   phone: '07883 758995',
-  openingHours: '[Placeholder: Showroom & Consultation Hours]',
+  openingHours: 'Monday – Friday, 9:00 AM – 5:00 PM',
   dataProtectionOfficer: '[Placeholder: Data Protection Contact Name / Info@azakitchens.uk]',
   warrantyDuration: '[Placeholder: Confirmed Cabinetry & Workmanship Warranty Period]',
   hardwareWarrantyNote: '[Placeholder: Hardware Manufacturer Warranty Terms]',
@@ -359,6 +359,12 @@ export const PAGE_SEO: Record<Exclude<PageRoute, BrandInstallationRoute>, PageSE
     description:
       'Answers to common questions about consultations, site surveys, custom cabinetry finishes, wardrobe internals, media walls, and care guidance.',
     schemaType: 'FAQPage',
+  },
+  '/blogs': {
+    title: 'Planning Guides & Blog | AZA Kitchens & Bedrooms',
+    description:
+      'Practical homeowner guides on kitchen installation preparation, choosing UK & European cabinet brands, bedroom bridging storage, media walls, and finish aftercare.',
+    schemaType: 'CollectionPage',
   },
   '/contact': {
     title: 'Contact & Design Consultation | AZA Kitchens & Bedrooms',

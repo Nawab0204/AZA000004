@@ -8,6 +8,7 @@ import { ServicePage } from './pages/ServicePage';
 import { ProjectsPage } from './pages/ProjectsPage';
 import { AboutPage } from './pages/AboutPage';
 import { FaqsPage } from './pages/FaqsPage';
+import { BlogsPage } from './pages/BlogsPage';
 import { ContactPage } from './pages/ContactPage';
 import { LegalPage } from './pages/LegalPages';
 import { BrandInstallationPage } from './pages/BrandInstallationPage';
@@ -28,6 +29,7 @@ const CORE_ROUTES: PageRoute[] = [
   '/projects',
   '/about',
   '/faqs',
+  '/blogs',
   '/contact',
   '/privacy-policy',
   '/cookie-policy',
@@ -75,13 +77,23 @@ export const App: React.FC = () => {
   );
   const [quotaExceeded, setQuotaExceeded] = useState(false);
 
-  const navigate = useCallback((route: PageRoute) => {
+  const navigate = useCallback((route: PageRoute, hash?: string) => {
     const cleanTarget = route === '/' ? '/' : route.replace(/\/+$/, '');
-    if (window.location.pathname !== cleanTarget) {
-      window.history.pushState({ route: cleanTarget }, '', cleanTarget);
+    const fullTarget = hash ? `${cleanTarget}#${hash}` : cleanTarget;
+    if (`${window.location.pathname}${window.location.hash}` !== fullTarget) {
+      window.history.pushState({ route: cleanTarget }, '', fullTarget);
     }
     setCurrentRoute(cleanTarget as PageRoute);
-    window.scrollTo({ top: 0, behavior: 'auto' });
+    if (hash) {
+      window.setTimeout(() => {
+        const el = document.getElementById(hash);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }, 80);
+    } else {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
   }, []);
 
   useEffect(() => {
@@ -166,6 +178,14 @@ export const App: React.FC = () => {
           'Walsall',
           'Coventry',
           'West Midlands',
+        ],
+        openingHoursSpecification: [
+          {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+            opens: '09:00',
+            closes: '17:00',
+          },
         ],
         sameAs: [
           ...SOCIAL_LINKS.map((s) => s.url),
@@ -298,6 +318,8 @@ export const App: React.FC = () => {
         return <AboutPage onNavigate={navigate} />;
       case '/faqs':
         return <FaqsPage onNavigate={navigate} />;
+      case '/blogs':
+        return <BlogsPage onNavigate={navigate} />;
       case '/contact':
         return <ContactPage />;
       case '/privacy-policy':

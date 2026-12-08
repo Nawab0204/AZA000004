@@ -16,12 +16,38 @@ export type PageRoute =
   | '/projects'
   | '/about'
   | '/faqs'
+  | '/blogs'
   | '/contact'
   | '/privacy-policy'
   | '/cookie-policy'
   | '/terms-and-conditions'
   | '/warranty'
   | BrandInstallationRoute;
+
+export type BlogCategory =
+  | 'All'
+  | 'Kitchen Planning'
+  | 'Brands & Buying'
+  | 'Bedroom & Wardrobe Guides'
+  | 'Media Walls & Joinery'
+  | 'Care & Aftercare';
+
+export interface BlogArticle {
+  id: string;
+  slug: string;
+  title: string;
+  category: Exclude<BlogCategory, 'All'>;
+  publishedDate: string;
+  readTime: string;
+  summary: string;
+  image: string;
+  imageAlt: string;
+  keyTakeaways: string[];
+  sections: {
+    heading: string;
+    paragraphs: string[];
+  }[];
+}
 
 export interface PageSEO {
   title: string;

@@ -68,8 +68,9 @@ const ReviewsCarouselShell: React.FC<{
 
   return (
     <section
+      id="google-reviews"
       aria-labelledby="google-reviews-heading"
-      className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24"
+      className="scroll-mt-32 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24"
     >
       <div className="bg-white border border-[#E5DFD7] rounded-2xl p-6 sm:p-10 lg:p-12 shadow-xs">
         {/* Top Summary Header */}

@@ -53,6 +53,10 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                   {CONTACT_INFO.email}
                 </a>
               </p>
+              <p>
+                <span className="font-semibold text-[#1C1917]">Hours:</span>{' '}
+                {PLACEHOLDER_BUSINESS_INFO.openingHours}
+              </p>
             </div>
             <div className="pt-2">
               <SocialLinksRow />
@@ -109,6 +113,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 { label: 'Home', route: '/' as PageRoute },
                 { label: 'About', route: '/about' as PageRoute },
                 { label: 'FAQs', route: '/faqs' as PageRoute },
+                { label: 'Blogs', route: '/blogs' as PageRoute },
                 { label: 'Contact', route: '/contact' as PageRoute },
               ].map((link) => (
                 <li key={link.route}>
