@@ -73,7 +73,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({ route, onNavigate }) => {
           <section className="space-y-2">
             <h2 className="font-display text-2xl font-semibold text-[#1C1917]">2. Information Collected</h2>
             <p>
-              When you complete a consultation or contact form, we may ask for your name, email address, telephone number, approximate area or postcode, and room requirements. In this standalone Google AI Studio preview, form entries are validated locally in your browser only and are not transmitted to external servers.
+              When you submit our contact or consultation form, we collect your name, email address, phone number, and your enquiry details so our Birmingham team can respond directly to your request via our email enquiry service.
             </p>
           </section>
 

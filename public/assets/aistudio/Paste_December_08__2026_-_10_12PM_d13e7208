@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="googleade5cb7168c5e5b2" />
+    <meta name="description" content="AZA Kitchen and Bedroom - Bespoke kitchen and wardrobe specialists in Birmingham. We offer expert custom-fitted kitchens, bedroom wardrobes, repair, and premium design across the Midlands. Get a free consultation today.">
+    <meta name="keywords" content="bespoke kitchens Birmingham, custom wardrobes Birmingham, fitted bedrooms, AZA Kitchen and Bedroom, kitchen installers midlands, high-end cabinetry, custom closets, wardrobe specialists, luxury kitchens Birmingham, built-in wardrobes, made to measure wardrobes, fitted kitchens, bedroom fitters Birmingham, kitchen design, wardrobe design, sliding wardrobes, modern kitchens, classic kitchens, kitchen renovation, bedroom renovation">
+    <meta name="author" content="AZA Kitchen and Bedroom">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="AZA Kitchen and Bedroom | Bespoke Wardrobe Specialists Birmingham">
+    <meta property="og:description" content="Transforming living spaces with high-end, custom-fitted kitchens and bedroom wardrobes that blend functional excellence with breathtaking Birmingham design.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://azakitchens.uk/">
+    <meta property="og:locale" content="en_GB">
+    
+    <title>AZA Kitchen and Bedroom | Bespoke Wardrobe Specialists Birmingham</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='url(%23grad)'/><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' stop-color='%23d4af37'/><stop offset='100%' stop-color='%23171717'/></linearGradient></defs><text x='50' y='65' font-family='serif' font-size='45' font-weight='bold' fill='white' text-anchor='middle'>AZ</text></svg>">
+
+    <link rel="canonical" href="https://azakitchens.uk/">
+
+    <!-- Performance Optimizations -->
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,300;7..72,400;7..72,500;7..72,600&family=Nunito+Sans:wght@300;400;500;600;700&display=swap" as="style">
+    <link rel="preload" href="assets/images/image1.jpg" as="image">
+
+    <!-- Structured Data (JSON-LD) for Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "AZA Kitchen and Bedroom",
+      "image": "https://azakitchens.uk/assets/images/image1.jpg",
+      "@id": "https://azakitchens.uk",
+      "url": "https://azakitchens.uk",
+      "telephone": "07883 758995",
+      "email": "Info@azakitchens.uk",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Birmingham Design Hub",
+        "addressLocality": "Birmingham",
+        "postalCode": "B1 2JP",
+        "addressCountry": "UK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 52.4862,
+        "longitude": -1.8904
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "sameAs": [
+        "https://www.instagram.com/abuzaid_2222/"
+      ],
+      "description": "Bespoke kitchen and bedroom wardrobe specialists based in Birmingham. Expert installation, repair, and premium design."
+    }
+    </script>
+    
+    <!-- Tailwind CSS 4 -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,300;7..72,400;7..72,500;7..72,600&family=Nunito+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- React & Babel -->
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <style type="text/tailwindcss">
+        @theme {
+            --font-serif: "Literata", serif;
+            --font-sans: "Helvetica Neue", Arial, sans-serif;
+            --color-glass-white: rgba(255, 255, 255, 0.25);
+            --color-glass-border: rgba(255, 255, 255, 0.3);
+            --shadow-glass: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+        }
+
+        @layer base {
+            body {
+                @apply text-neutral-900 font-sans antialiased overflow-x-hidden;
+                background-color: #e5e7eb;
+            }
+        }
+
+        @layer components {
+            .mesh-bg {
+                @apply fixed inset-0 -z-10;
+                background: 
+                  radial-gradient(at 0% 0%, #ffedd5 0px, transparent 50%), 
+                  radial-gradient(at 100% 0%, #fef3c7 0px, transparent 50%), 
+                  radial-gradient(at 100% 100%, #ffedd5 0px, transparent 50%), 
+                  radial-gradient(at 0% 100%, #fae8ff 0px, transparent 50%);
+                filter: blur(40px);
+            }
+
+            .glass-card {
+                @apply bg-white/25 border border-white/30 shadow-glass;
+                backdrop-filter: blur(16px);
+                -webkit-backdrop-filter: blur(16px);
+            }
+
+            /* Simple Fade In Animation */
+            .animate-fade-in {
+                animation: fadeIn 0.8s ease-out forwards;
+            }
+
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(20px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+
+            .animate-float {
+                animation: float 4s ease-in-out infinite;
+            }
+
+            @keyframes float {
+                0% { transform: translateY(0px); }
+                50% { transform: translateY(-12px); }
+                100% { transform: translateY(0px); }
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect, useRef } = React;
+
+        // --- ASSETS CONFIG ---
+        // These paths assume you have 'assets/images' and 'assets/videos' folders next to this index.html
+        const ASSETS = {
+            HERO_IMAGE: "assets/images/image1.jpg",
+            ABOUT_KITCHEN_WORK: "assets/images/about.jpg",
+            ABOUT_CRAFTSMANSHIP_1: "assets/images/image2.jpg",
+            ABOUT_CRAFTSMANSHIP_2: "assets/images/image3.jpg",
+            KITCHENS: [
+                {
+                  id: 1,
+                  title: "Slab-Front Handleless",
+                  subtitle: "Minimalist Design",
+                  image: "assets/images/portfolio1.jpg",
+                  description: "Achieve a seamless, minimalist look with smooth, handleless doors. Perfect for a clean and ultra-modern aesthetic."
+                },
+                {
+                  id: 2,
+                  title: "Concrete-Effect Textures",
+                  subtitle: "Industrial Chic",
+                  image: "assets/images/portfolio2.jpg",
+                  description: "Embrace industrial-chic design with cabinets featuring realistic concrete-textured finishes, adding urban character and depth."
+                },
+                {
+                  id: 3,
+                  title: "High-Gloss Laminate",
+                  subtitle: "Luxurious Polish",
+                  image: "assets/images/portfolio3.jpg",
+                  description: "Stunning, reflective high-gloss cabinets that brighten the space and create a polished, high-end feel."
+                },
+                {
+                  id: 4,
+                  title: "Deep Matte Finishes",
+                  subtitle: "Bold & Contemporary",
+                  image: "assets/images/portfolio4.jpg",
+                  description: "Rich colors like deep blue or stark black in bold matte finishes for a dramatic modern design statement."
+                },
+                {
+                  id: 5,
+                  title: "Functional Storage",
+                  subtitle: "Innovative Solutions",
+                  image: "assets/images/portfolio5.jpg",
+                  description: "Integrated appliance housing, custom larder units, and innovative storage configurations for maximum practicality."
+                },
+                {
+                  id: 6,
+                  title: "Modern Hardware",
+                  subtitle: "Sophisticated Accents",
+                  image: "assets/images/portfolio6.jpg",
+                  description: "Horizontally and vertically mounted elegant black or brushed metal bar handles for a refined final touch."
+                },
+                {
+                  id: 7,
+                  title: "Classic White Shaker",
+                  subtitle: "Timeless Elegance",
+                  image: "assets/images/image7.jpg",
+                  description: "Timeless white shaker kitchen with wooden countertops and elegant black hardware for a bright, classic feel."
+                },
+                {
+                  id: 8,
+                  title: "Modern Gloss & Oak",
+                  subtitle: "Contemporary Warmth",
+                  image: "assets/images/image8.jpg",
+                  description: "Sleek white gloss cabinets paired with a solid oak island, blending contemporary shine with natural warmth."
+                },
+                {
+                  id: 9,
+                  title: "Marble & Soft Grey",
+                  subtitle: "Sophisticated Luxury",
+                  image: "assets/images/image9.jpg",
+                  description: "Sophisticated light grey cabinetry set against stunning marble floors and backsplashes, creating an opulent atmosphere."
+                },
+                {
+                  id: 10,
+                  title: "Compact Chic",
+                  subtitle: "Efficient Design",
+                  image: "assets/images/image10.jpg",
+                  description: "Maximizing space with crisp white modern units and practical wooden worktops, perfect for efficient culinary prep."
+                },
+                {
+                  id: 11,
+                  title: "Traditional Grey Shaker",
+                  subtitle: "Detailed Craftsmanship",
+                  image: "assets/images/image11.jpg",
+                  description: "Beautifully detailed grey shaker cabinets with glass display units and striking marble-veined quartz surfaces."
+                },
+                {
+                  id: 12,
+                  title: "Island Centric",
+                  subtitle: "Social Hub",
+                  image: "assets/images/image12.jpg",
+                  description: "A statement grey shaker kitchen featuring an integrated island with stylish pendant lighting for the perfect social hub."
+                },
+                {
+                  id: 13,
+                  title: "Functional Utility",
+                  subtitle: "Organized Haven",
+                  image: "assets/images/image13.jpg",
+                  description: "Custom-built open shelving and complementary base units, turning a practical utility space into an organized haven."
+                }
+            ],
+            WARDROBES: [
+                {
+                  id: 1,
+                  title: "Mirrored Sliding Walk-in",
+                  subtitle: "Space Saving",
+                  image: "assets/images/bedroom1.jpg",
+                  description: "Space-saving sliding doors featuring a central mirror and sleek matte black frames for a contemporary bedroom."
+                },
+                {
+                  id: 2,
+                  title: "Commercial Pharmacy",
+                  subtitle: "Bespoke Fit-out",
+                  image: "assets/images/image15.jpg",
+                  description: "Bespoke commercial shelving and counter installations, designed for precision, durability, and practical workflow."
+                },
+                {
+                  id: 3,
+                  title: "Bespoke Alcove Fit",
+                  subtitle: "Seamless Integration",
+                  image: "assets/images/bedroom2.jpg",
+                  description: "Seamlessly integrated floor-to-ceiling grey wardrobes, custom-built to maximize storage around existing room features."
+                },
+                {
+                  id: 4,
+                  title: "Custom Interiors",
+                  subtitle: "Smart Storage",
+                  image: "assets/images/bedroom3.jpg",
+                  description: "Thoughtfully designed wardrobe interiors with adjustable shelving, double hanging rails, and integrated drawers."
+                },
+                {
+                  id: 5,
+                  title: "Spacious Open Frame",
+                  subtitle: "Ultimate Organization",
+                  image: "assets/images/bedroom4.jpg",
+                  description: "A robust internal wardrobe frame designed for ultimate organization, ready to be enclosed by elegant sliding doors."
+                },
+                {
+                  id: 6,
+                  title: "Minimalist Flush Fit",
+                  subtitle: "Understated Elegance",
+                  image: "assets/images/bedroom5.jpg",
+                  description: "Clean, handleless grey wardrobe fronts that provide an ultra-modern, understated elegance to any master bedroom."
+                }
+            ],
+            CTA_VIDEO: "assets/videos/video1.mp4"
+        };
+
+        // --- Icons Helper ---
+        const Icon = ({ name, className }) => {
+            const spanRef = useRef(null);
+            useEffect(() => {
+                if (spanRef.current && window.lucide) {
+                    const iconName = window.lucide.icons[name] ? name : 'Circle';
+                    
+                    // Reset inner HTML to the i tag so createIcons can replace it again if name/className changes
+                    spanRef.current.innerHTML = `<i data-lucide="${iconName}"></i>`;
+                    
+                    window.lucide.createIcons({
+                        root: spanRef.current,
+                        attrs: { class: className },
+                        nameAttr: 'data-lucide',
+                        icons: { [iconName]: window.lucide.icons[iconName] }
+                    });
+                }
+            }, [name, className]);
+            
+            return <span ref={spanRef} className="inline-flex items-center justify-center align-middle" />;
+        };
+
+        // --- Social/Custom Icons ---
+        const WhatsAppLogo = ({ className }) => (
+            <svg className={className} viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+            </svg>
+        );
+
+        const TiktokLogo = ({ className }) => (
+            <svg className={className} viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+            </svg>
+        );
+
+        const FacebookLogo = ({ className }) => (
+            <svg className={className} viewBox="0 0 24 24" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+        );
+
+        const InstagramLogo = ({ className }) => (
+            <svg className={className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+            </svg>
+        );
+
+        const FloatingWhatsApp = () => (
+            <a 
+                href="https://wa.me/447883758995" 
+                target="_blank" 
+                rel="noreferrer"
+                className="fixed bottom-8 right-8 z-[100] bg-[#25D366] text-white p-4 rounded-full shadow-[0_8px_30px_rgb(37,211,102,0.4)] hover:shadow-[0_8px_40px_rgb(37,211,102,0.6)] transition-all duration-300 animate-float group flex items-center justify-center cursor-pointer hover:bg-[#20BE59]"
+                aria-label="Chat on WhatsApp"
+            >
+                <WhatsAppLogo className="w-8 h-8" />
+                <span className="absolute right-full mr-4 bg-white text-neutral-900 text-sm font-bold px-4 py-2 rounded-2xl shadow-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap pointer-events-none">
+                    Start a Chat
+                </span>
+            </a>
+        );
+
+        // --- Components ---
+
+        const Navbar = ({ activePage, setActivePage }) => {
+            const [isMenuOpen, setIsMenuOpen] = useState(false);
+            const navLinks = [
+                { name: "Home", id: "home" },
+                { name: "About", id: "about" },
+                { name: "Kitchens", id: "kitchens" },
+                { name: "Wardrobes", id: "wardrobes" },
+                { name: "Gallery", id: "gallery" },
+                { name: "Blog", id: "blog" },
+                { name: "Contact", id: "contact" }
+            ];
+
+            return (
+                <>
+                    <nav className="fixed top-4 left-4 right-4 z-50 glass-card rounded-2xl transition-all duration-300">
+                        <div className="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between">
+                            <a href="#" onClick={() => setActivePage('home')} className="flex items-center gap-3">
+                                <div className="w-10 h-10 bg-neutral-900 rounded-xl flex items-center justify-center">
+                                    <span className="text-white font-bold text-lg leading-none">AZ</span>
+                                </div>
+                                <div className="flex flex-col">
+                                    <span className="text-xl font-bold tracking-tight text-neutral-900 leading-none">AZA</span>
+                                    <span className="text-[10px] font-bold text-neutral-500 uppercase tracking-widest mt-1 text-nowrap">Kitchen and Bedroom</span>
+                                </div>
+                            </a>
+
+                            <div className="hidden md:flex items-center gap-10">
+                                {navLinks.map((link) => (
+                                    <a 
+                                        key={link.id} 
+                                        href={`#${link.id}`}
+                                        onClick={(e) => { e.preventDefault(); setActivePage(link.id); }}
+                                        className={`text-sm font-bold uppercase tracking-widest transition-colors ${
+                                            activePage === link.id ? "text-neutral-900 underline decoration-2 underline-offset-8" : "text-neutral-500 hover:text-neutral-900"
+                                        }`}
+                                    >
+                                        {link.name}
+                                    </a>
+                                ))}
+                                <a 
+                                    href="#contact"
+                                    onClick={(e) => { e.preventDefault(); setActivePage('contact'); }}
+                                    className="bg-neutral-900 text-white px-8 py-3 rounded-xl text-sm font-bold hover:bg-neutral-800 transition-all shadow-xl active:scale-95"
+                                >
+                                    Get a Quote
+                                </a>
+                            </div>
+
+                            <button className="md:hidden p-2 text-neutral-900" onClick={() => setIsMenuOpen(!isMenuOpen)}>
+                                {isMenuOpen ? <Icon name="X" /> : <Icon name="Menu" />}
+                            </button>
+                        </div>
+                    </nav>
+
+                    {isMenuOpen && (
+                        <div className="fixed inset-4 z-40 glass-card rounded-3xl pt-32 px-8 md:hidden animate-fade-in">
+                            <div className="flex flex-col gap-8 text-2xl font-bold text-neutral-900">
+                                {navLinks.map((link) => (
+                                    <a key={link.id} href={`#${link.id}`} onClick={(e) => { e.preventDefault(); setActivePage(link.id); setIsMenuOpen(false); }}>
+                                        {link.name}
+                                    </a>
+                                ))}
+                                <a 
+                                    href="#contact"
+                                    onClick={(e) => { e.preventDefault(); setActivePage('contact'); setIsMenuOpen(false); }}
+                                    className="bg-neutral-900 text-white py-5 rounded-2xl w-full mt-4 text-center text-lg font-bold"
+                                >
+                                    Get a Quote
+                                </a>
+                            </div>
+                        </div>
+                    )}
+                </>
+            );
+        };
+
+        const Footer = () => (
+            <footer className="py-20 px-6">
+                <div className="max-w-7xl mx-auto border-t border-neutral-300 pt-20 flex flex-col md:flex-row justify-between items-center gap-10">
+                    <div className="flex items-center gap-3">
+                        <div className="w-10 h-10 bg-neutral-900 rounded-xl flex items-center justify-center">
+                            <span className="text-white font-bold text-lg leading-none">AZ</span>
+                        </div>
+                        <div className="flex flex-col">
+                            <span className="text-xl font-bold tracking-tight text-neutral-900 leading-none uppercase">AZA</span>
+                            <span className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest mt-1">Kitchen and Bedroom</span>
+                        </div>
+                    </div>
+
+                    <div className="flex gap-10 text-[10px] uppercase tracking-widest font-black text-neutral-400 text-center md:text-left">
+                        <p>© 2026 AZA Kitchen and Bedroom Wardrobes - Birmingham, UK</p>
+                    </div>
+
+                    <div className="flex gap-6">
+                        <a href="https://www.instagram.com/abuzaid_2222/reels/" target="_blank" rel="noreferrer" className="w-12 h-12 glass-card text-neutral-900 rounded-2xl flex items-center justify-center hover:bg-neutral-900 hover:text-white transition-all shadow-sm">
+                            <InstagramLogo className="w-5 h-5" />
+                        </a>
+                        <a href="https://web.facebook.com/profile.php?id=61575408584038" className="w-12 h-12 glass-card text-neutral-900 rounded-2xl flex items-center justify-center hover:bg-neutral-900 hover:text-white transition-all shadow-sm">
+                            <FacebookLogo className="w-5 h-5" />
+                        </a>
+                        <a href="https://www.tiktok.com/@aza_kitchen.bedroom" target="_blank" rel="noreferrer" className="w-12 h-12 glass-card text-neutral-900 rounded-2xl flex items-center justify-center hover:bg-neutral-900 hover:text-white transition-all shadow-sm">
+                            <TiktokLogo className="w-5 h-5" />
+                        </a>
+                    </div>
+                </div>
+            </footer>
+        );
+
+        // --- Pages ---
+
+        const Home = ({ setActivePage }) => (
+            <div className="animate-fade-in">
+                {/* Hero */}
+                <section className="relative pt-36 pb-20 md:pt-48 md:pb-32 px-6 overflow-hidden">
+                    <div className="max-w-7xl mx-auto grid md:grid-cols-12 gap-10 items-center">
+                        <div className="md:col-span-7">
+                            <div className="glass-card inline-flex items-center gap-2 px-4 py-2 rounded-full text-[10px] uppercase tracking-[0.3em] font-black mb-8 text-neutral-800 shadow-sm">
+                                <span className="w-2 h-2 bg-blue-500 rounded-full" />
+                                Birmingham's Kitchen and Bedroom Specialists
+                            </div>
+                            <h1 className="text-5xl md:text-8xl font-serif font-black leading-[1.05] text-neutral-900 mb-8 tracking-tighter">
+                                Bespoke <span className="text-neutral-500 italic">Craftsmanship</span> for Your Home.
+                            </h1>
+                            <p className="text-neutral-600 mb-12 leading-relaxed text-xl md:text-2xl font-medium max-w-2xl italic">
+                                "Transforming living spaces with high-end, custom-fitted kitchens and bedroom wardrobes that blend functional excellence with breathtaking Birmingham design."
+                            </p>
+                            <div className="flex flex-wrap gap-5">
+                                <button onClick={() => setActivePage('kitchens')} className="bg-neutral-900 text-white px-10 py-5 rounded-2xl shadow-2xl font-black text-lg hover:bg-neutral-800 transition-all flex items-center gap-3">
+                                    Explore Work <Icon name="ArrowRight" className="w-5 h-5" />
+                                </button>
+                                <button onClick={() => setActivePage('contact')} className="glass-card text-neutral-900 px-10 py-5 rounded-2xl font-black text-lg border border-white/40 hover:bg-white/40 transition-all shadow-lg">
+                                    Book Appointment
+                                </button>
+                            </div>
+                        </div>
+                        <div className="md:col-span-5 relative">
+                            <div className="glass-card rounded-[40px] overflow-hidden p-3 border-white/80 shadow-2xl">
+                                <img src={ASSETS.HERO_IMAGE} className="w-full h-[500px] object-cover rounded-[30px]" alt="Luxury Bespoke Kitchen Installation" fetchPriority="high" />
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                {/* Section: Modern Cabinetry Collection */}
+                <section className="py-24 px-6">
+                    <div className="max-w-7xl mx-auto">
+                        <div className="text-center mb-20">
+                            <div className="text-[10px] uppercase tracking-[0.4em] font-black text-neutral-400 mb-4">The Collection</div>
+                            <h2 className="text-4xl md:text-7xl font-serif font-black text-neutral-900 mb-8 leading-tight">Modern <span className="italic text-neutral-500">Cabinetry</span></h2>
+                            <p className="text-neutral-600 text-xl leading-relaxed max-w-3xl mx-auto italic">
+                                Transform your kitchen with our curated collection of contemporary cabinets, designed for sleek functionality and sophisticated style.
+                            </p>
+                        </div>
+
+                        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                            {ASSETS.KITCHENS.slice(0,6).map((item, i) => (
+                                <div 
+                                    key={i} 
+                                    className="glass-card p-10 rounded-[40px] border-white/30 hover:-translate-y-2 transition-transform duration-300"
+                                >
+                                    <div className="w-12 h-12 bg-neutral-900 text-white rounded-xl flex items-center justify-center mb-6 shadow-lg">
+                                        <Icon name="Sparkles" className="w-6 h-6" />
+                                    </div>
+                                    <h4 className="text-xl font-black text-neutral-900 uppercase mb-4 tracking-tight">{item.title}</h4>
+                                    <p className="text-neutral-500 italic text-sm leading-relaxed">{item.description}</p>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+
+                {/* Section: Crafting perfection */}
+                <section className="py-24 px-6 bg-white/10">
+                    <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+                        <div className="order-2 md:order-1">
+                            <div className="grid grid-cols-2 gap-4">
+                                 <img src={ASSETS.ABOUT_CRAFTSMANSHIP_1} className="w-full h-64 object-cover rounded-[32px] glass-card p-1 shadow-lg mt-8" alt="Craftsmanship" />
+                                 <img src={ASSETS.ABOUT_CRAFTSMANSHIP_2} className="w-full h-64 object-cover rounded-[32px] glass-card p-1 shadow-lg" alt="Details" />
+                            </div>
+                        </div>
+                        <div className="order-1 md:order-2">
+                            <div className="text-[10px] uppercase tracking-[0.3em] font-black text-neutral-400 mb-6">Our Philosophy</div>
+                            <h2 className="text-4xl md:text-6xl font-serif font-black text-neutral-900 mb-8 leading-tight">Masterful <span className="italic text-neutral-500">Installation</span> that Lasts.</h2>
+                            <p className="text-neutral-600 text-xl leading-relaxed mb-8 italic">
+                                Based in the heart of Birmingham, AZA Kitchen and Bedroom Wardrobes has built a reputation for zero-compromise quality. We understand that your home is your sanctuary, and every install should reflect that.
+                            </p>
+                            <ul className="space-y-4">
+                                {["Premium Sourced Materials", "Expert Birmingham Installers", "Bespoke Design Consultancy", "10-Year Craftsmanship Warranty"].map((item, i) => (
+                                    <li key={i} className="flex items-center gap-3 font-bold text-neutral-800">
+                                        <Icon name="CheckCircle2" className="w-5 h-5 text-green-500" /> {item}
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                {/* Quick Feature Grid */}
+                <section className="py-24 px-6">
+                    <div className="max-w-7xl mx-auto grid md:grid-cols-4 gap-8">
+                        {[
+                            { icon: "ShieldCheck", title: "Fully Insured", desc: "Complete peace of mind for every installation." },
+                            { icon: "Star", title: "Premium Quality", desc: "Only the finest hardware and finishes." },
+                            { icon: "Clock", title: "On-Time Service", desc: "We respect your schedule and deadlines." },
+                            { icon: "Users", title: "Local Team", desc: "Dedicated Birmingham-based fitters." }
+                        ].map((f, i) => (
+                            <div key={i} className="glass-card p-10 rounded-[32px] text-center border-white/30 hover:scale-105 transition-transform duration-300">
+                                <div className="w-14 h-14 bg-neutral-900 text-white rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-xl">
+                                    <Icon name={f.icon} className="w-7 h-7" />
+                                </div>
+                                <h4 className="text-lg font-black text-neutral-900 uppercase mb-3">{f.title}</h4>
+                                <p className="text-neutral-500 italic text-sm">{f.desc}</p>
+                            </div>
+                        ))}
+                    </div>
+                </section>
+
+                {/* Video Teaser */}
+                <section className="py-24 px-6">
+                   <div className="max-w-7xl mx-auto glass-card rounded-[50px] p-4 border-white shadow-2xl relative overflow-hidden group h-[400px] md:h-[600px]">
+                      <video autoPlay muted loop playsInline className="w-full h-full object-cover rounded-[40px] grayscale-[0.3] group-hover:grayscale-0 transition-all duration-1000">
+                        <source src={ASSETS.CTA_VIDEO} type="video/mp4" />
+                      </video>
+                      <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-10 bg-neutral-900/20 group-hover:bg-neutral-900/10 transition-colors">
+                        <h2 className="text-4xl md:text-7xl font-serif font-black text-white mb-6 drop-shadow-2xl">Bespoke <span className="italic opacity-80">Living</span></h2>
+                        <button onClick={() => setActivePage('contact')} className="bg-white text-neutral-900 px-10 py-5 rounded-2xl font-black text-xl hover:scale-110 transition-transform shadow-2xl">Start Your Journey</button>
+                      </div>
+                   </div>
+                </section>
+            </div>
+        );
+
+        const About = () => (
+            <div className="pt-40 px-6 max-w-7xl mx-auto pb-24 animate-fade-in">
+                {/* Hero Section */}
+                <div className="text-center mb-24">
+                    <div className="text-[10px] uppercase tracking-[0.4em] font-black text-neutral-400 mb-4">About Us</div>
+                    <h1 className="text-5xl md:text-8xl font-serif font-black text-neutral-900 mb-8 leading-none">The <span className="italic text-neutral-500">AZA Way.</span></h1>
+                    <p className="text-neutral-500 text-xl md:text-2xl italic font-medium max-w-3xl mx-auto">"Defining the standard for high-end cabinetry, fitted kitchens, and bespoke wardrobe solutions across Birmingham."</p>
+                </div>
+
+                {/* Our Story */}
+                <div className="grid md:grid-cols-2 gap-16 items-center mb-32">
+                    <div className="relative">
+                        <div className="glass-card rounded-[40px] p-3 shadow-2xl border-white overflow-hidden">
+                            <img src={ASSETS.ABOUT_KITCHEN_WORK} className="w-full h-[600px] object-cover rounded-[30px]" alt="Master installer working on a bespoke kitchen" loading="lazy" />
+                        </div>
+                        <div className="absolute -bottom-10 -right-10 bg-neutral-900 p-8 rounded-[32px] text-white hidden md:block">
+                           <Icon name="Award" className="w-10 h-10 mb-4 text-neutral-500" />
+                           <p className="text-2xl font-black">Certified</p>
+                           <p className="text-sm opacity-60">Master Installers</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h2 className="text-3xl md:text-5xl font-serif font-black text-neutral-900 mb-8">Crafting Your <span className="italic text-neutral-500">Sanctuary</span></h2>
+                        <div className="space-y-6 text-lg text-neutral-600 leading-relaxed font-serif">
+                            <p>AZA Kitchen and Bedroom Wardrobes was founded in 2022 on a simple principle: high-end design must be matched with flawless execution. We observed a market filled with standard solutions, but homes deserve more. We noticed a gap for installers who truly care about the final millimeter.</p>
+                            <p>Operating from the heart of Birmingham, our dedicated team of carpenters, designers, and fitters bring luxury storage and culinary spaces to life. We specialize in large-scale kitchen transformations, precision bedroom wardrobes, and bespoke commercial fit-outs like pharmacy shelving.</p>
+                            <p>Every piece of wood we cut and every hinge we secure is a testament to our profound dedication to the craft. We don't just assemble furniture; we build the enduring infrastructure of your daily life, creating spaces where families gather and mornings begin smoothly.</p>
+                        </div>
+                    </div>
+                </div>
+
+                {/* Core Values */}
+                <div className="bg-neutral-900 rounded-[40px] p-12 md:p-20 text-white mb-32 shadow-2xl relative overflow-hidden">
+                    <div className="absolute top-0 left-0 w-full h-full opacity-10 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
+                    <div className="relative z-10">
+                        <h2 className="text-3xl md:text-5xl font-serif font-black mb-16 text-center">Our <span className="italic text-neutral-400">Pillars of Quality</span></h2>
+                        <div className="grid md:grid-cols-3 gap-12 text-center md:text-left">
+                            <div>
+                                <Icon name="Hammer" className="w-8 h-8 mb-6 text-neutral-400 mx-auto md:mx-0" />
+                                <h4 className="text-xl font-bold mb-4">Precision Craftsmanship</h4>
+                                <p className="text-neutral-400 leading-relaxed text-sm">We believe in making things fit perfectly. From complex alcoves to expansive wall spaces, our meticulous approach ensures seamless integration tailored exactly to your home's unique dimensions.</p>
+                            </div>
+                            <div>
+                                <Icon name="Shield" className="w-8 h-8 mb-6 text-neutral-400 mx-auto md:mx-0" />
+                                <h4 className="text-xl font-bold mb-4">Uncompromising Materials</h4>
+                                <p className="text-neutral-400 leading-relaxed text-sm">A beautiful design is only as good as the materials used. We source premium timbers, robust hardware, and exquisite finishes to guarantee longevity and enduring beauty.</p>
+                            </div>
+                            <div>
+                                <Icon name="HeartHandshake" className="w-8 h-8 mb-6 text-neutral-400 mx-auto md:mx-0" />
+                                <h4 className="text-xl font-bold mb-4">Client-Centric Process</h4>
+                                <p className="text-neutral-400 leading-relaxed text-sm">Your vision guides us. We consult closely at every stage—from initial measurement to final installation—ensuring the resulting space feels authentically yours and functions beautifully.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                {/* The Process */}
+                <div className="grid md:grid-cols-2 gap-16 items-center">
+                    <div className="order-2 md:order-1">
+                        <div className="text-[10px] uppercase tracking-[0.4em] font-black text-neutral-400 mb-4">How We Work</div>
+                        <h2 className="text-3xl md:text-5xl font-serif font-black text-neutral-900 mb-8">From Concept to <span className="italic text-neutral-500">Completion</span></h2>
+                        
+                        <div className="space-y-8 relative before:absolute before:inset-0 before:ml-6 before:-translate-x-px before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-neutral-300 before:to-transparent">
+                            {[
+                                { step: "01", title: "Consultation & Design", desc: "We discuss your needs, take precise measurements, and propose designs that maximize both aesthetics and function." },
+                                { step: "02", title: "Material Selection", desc: "Choose from our extensive range of premium finishes, colors, worktops, and elegant hardware." },
+                                { step: "03", title: "Bespoke Manufacturing", desc: "We prepare the cabinetry to exact specifications, ensuring everything is ready for a smooth installation." },
+                                { step: "04", title: "Expert Installation", desc: "Our Birmingham-based team installs your new kitchen or wardrobe with minimal disruption and absolute precision." }
+                            ].map((item, i) => (
+                                <div key={i} className="flex gap-6 relative">
+                                    <div className="flex-shrink-0 w-12 h-12 rounded-full border-2 border-neutral-200 bg-white flex items-center justify-center font-black text-neutral-400 z-10 shadow-sm transition-colors hover:border-neutral-900 hover:text-neutral-900">
+                                        {item.step}
+                                    </div>
+                                    <div className="pt-2 pb-8 border-b border-neutral-200/60 last:border-0">
+                                        <h4 className="text-xl font-bold text-neutral-900 mb-2">{item.title}</h4>
+                                        <p className="text-neutral-500 text-sm leading-relaxed">{item.desc}</p>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                    <div className="order-1 md:order-2">
+                        <div className="grid grid-cols-2 gap-4">
+                             <img src={ASSETS.ABOUT_CRAFTSMANSHIP_1} className="w-full h-80 object-cover rounded-[32px] glass-card p-1 shadow-lg mt-12 hover:-translate-y-2 transition-transform duration-500" alt="Craftsmanship detail" loading="lazy" />
+                             <img src={ASSETS.ABOUT_CRAFTSMANSHIP_2} className="w-full h-80 object-cover rounded-[32px] glass-card p-1 shadow-lg hover:-translate-y-2 transition-transform duration-500" alt="Workspace" loading="lazy" />
+                         </div>
+                    </div>
+                </div>
+
+                {/* Footer Credit */}
+                <div className="mt-16 text-center">
+                    <p className="text-neutral-400 text-xs tracking-wider">
+                        <a href="https://nawab0204.github.io/Botlytics/" target="_blank" rel="noreferrer" className="hover:text-neutral-500 transition-colors">
+                            Made by Muhammad Ali Husnain Nawab.
+                        </a>
+                    </p>
+                </div>
+            </div>
+        );
+
+        const KitchensPortfolio = () => (
+            <div className="pt-40 px-6 max-w-7xl mx-auto pb-24 animate-fade-in">
+                <div className="flex flex-col md:flex-row md:items-end justify-between gap-10 mb-16 px-4">
+                    <div>
+                        <div className="text-[10px] uppercase tracking-[0.4em] font-black text-neutral-400 mb-4">Kitchen Portfolio</div>
+                        <h1 className="text-5xl md:text-8xl font-serif font-black text-neutral-900 leading-none">Our <span className="italic text-neutral-500">Kitchens</span></h1>
+                    </div>
+                    <p className="text-neutral-500 text-xl font-medium italic max-w-sm">A curated selection of our finest bespoke kitchen projects across the UK.</p>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    {ASSETS.KITCHENS.map((k, idx) => (
+                        <div key={k.id} className="group">
+                            <div className="glass-card rounded-[48px] p-5 h-full relative overflow-hidden flex flex-col border-white/40 shadow-xl transition-all duration-500 hover:shadow-2xl">
+                                <div className="relative aspect-[4/5] rounded-[36px] overflow-hidden mb-8">
+                                    <img 
+                                        src={k.image} 
+                                        alt={k.title}
+                                        loading="lazy"
+                                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 grayscale-[0.1] group-hover:grayscale-0"
+                                    />
+                                    <div className="absolute inset-0 bg-neutral-900/10 group-hover:bg-transparent transition-colors duration-500" />
+                                </div>
+                                <div className="px-5 pb-6">
+                                    <p className="text-[10px] font-black uppercase tracking-[0.3em] text-neutral-400 mb-2">{k.subtitle}</p>
+                                    <h3 className="text-3xl font-serif font-black text-neutral-900 mb-4">{k.title}</h3>
+                                    <p className="text-neutral-500 text-sm italic font-medium leading-relaxed">{k.description}</p>
+                                </div>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            </div>
+        );
+
+        const WardrobesPortfolio = () => (
+            <div className="pt-40 px-6 max-w-7xl mx-auto pb-24 animate-fade-in">
+                <div className="flex flex-col md:flex-row md:items-end justify-between gap-10 mb-16 px-4">
+                    <div>
+                        <div className="text-[10px] uppercase tracking-[0.4em] font-black text-neutral-400 mb-4">Wardrobes & Commercial</div>
+                        <h1 className="text-5xl md:text-8xl font-serif font-black text-neutral-900 leading-none">Bespoke <span className="italic text-neutral-500">Fitted</span></h1>
+                    </div>
+                    <p className="text-neutral-500 text-xl font-medium italic max-w-sm">Explore our custom bedroom wardrobes and precision commercial fit-outs.</p>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    {ASSETS.WARDROBES.map((k, idx) => (
+                        <div key={k.id} className="group">
+                            <div className="glass-card rounded-[48px] p-5 h-full relative overflow-hidden flex flex-col border-white/40 shadow-xl transition-all duration-500 hover:shadow-2xl">
+                                <div className="relative aspect-[4/5] rounded-[36px] overflow-hidden mb-8">
+                                    <img 
+                                        src={k.image} 
+                                        alt={k.title}
+                                        loading="lazy"
+                                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000 grayscale-[0.1] group-hover:grayscale-0"
+                                    />
+                                    <div className="absolute inset-0 bg-neutral-900/10 group-hover:bg-transparent transition-colors duration-500" />
+                                </div>
+                                <div className="px-5 pb-6">
+                                    <p className="text-[10px] font-black uppercase tracking-[0.3em] text-neutral-400 mb-2">{k.subtitle}</p>
+                                    <h3 className="text-3xl font-serif font-black text-neutral-900 mb-4">{k.title}</h3>
+                                    <p className="text-neutral-500 text-sm italic font-medium leading-relaxed">{k.description}</p>
+                                </div>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            </div>
+        );
+
+        const Gallery = () => {
+            const videos = [
+                { id: 1, title: "Modern Kitchen Layout", src: "assets/videos/video1.mp4" },
+                { id: 2, title: "Sliding Wardrobe Mechanism", src: "assets/videos/video2.mp4" },
+                { id: 3, title: "Custom Cabinetry Showcase", src: "assets/videos/video3.mp4" },
+                { id: 4, title: "Kitchen Island Installation", src: "assets/videos/video4.mp4" },
+                { id: 5, title: "Walk-in Wardrobe Tour", src: "assets/videos/video5.mp4" },
+                { id: 6, title: "Luxury Kitchen Finish", src: "assets/videos/video6.mp4" }
+            ];
+
+            return (
+                <div className="pt-40 px-6 max-w-7xl mx-auto pb-24 animate-fade-in">
+                    <div className="max-w-3xl mb-20 text-center mx-auto">
+                        <div className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-neutral-900/5 border border-neutral-200/50 mb-8 backdrop-blur-md">
+                            <Icon name="PlayCircle" className="w-4 h-4 text-neutral-900" />
+                            <span className="text-[10px] font-black uppercase tracking-[0.3em] text-neutral-900">Video Gallery</span>
+                        </div>
+                        <h2 className="text-5xl md:text-8xl font-serif font-black text-neutral-900 leading-none mb-6">Our <span className="italic text-neutral-500">Video</span> Gallery.</h2>
+                        <p className="text-neutral-500 text-xl font-medium italic">Watch our craftsmanship in action. From custom fitted kitchens to bespoke bedroom wardrobes.</p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                        {videos.map(video => (
+                            <div key={video.id} className="group glass-card rounded-[36px] overflow-hidden border-white/40 shadow-xl transition-all duration-500 hover:shadow-2xl flex flex-col relative aspect-[4/5] bg-neutral-900 flex items-center justify-center">
+                                <video 
+                                    src={video.src}
+                                    className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500"
+                                    controls
+                                    preload="metadata"
+                                    controlsList="nodownload"
+                                />
+                                <div className="absolute top-0 left-0 right-0 p-6 bg-gradient-to-b from-black/80 to-transparent pointer-events-none">
+                                    <h3 className="text-white text-xl font-bold font-serif shadow-sm">{video.title}</h3>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            );
+        };
+
+        const BlogPost = ({ post, onBack }) => {
+            useEffect(() => {
+                window.scrollTo(0, 0);
+            }, []);
+
+            return (
+                <article className="pt-40 px-6 max-w-4xl mx-auto pb-24 animate-fade-in relative space-y-12">
+                    <button onClick={(e) => { e.preventDefault(); onBack(); }} className="inline-flex items-center gap-2 text-neutral-500 hover:text-neutral-900 transition-colors font-bold uppercase tracking-widest text-sm">
+                        <Icon name="ArrowLeft" className="w-5 h-5" /> Back to Journal
+                    </button>
+                    
+                    <div className="text-center md:text-left">
+                        <div className="inline-flex items-center gap-3 px-6 py-2 rounded-full bg-neutral-900 text-white text-xs font-black uppercase tracking-widest mb-6 shadow-md">
+                            {post.category}
+                        </div>
+                        <h1 className="text-4xl md:text-6xl font-serif font-black text-neutral-900 leading-tight mb-6">{post.title}</h1>
+                        <div className="flex items-center md:justify-start justify-center gap-4 text-neutral-500 font-medium italic">
+                            <span>{post.date}</span>
+                            <span>•</span>
+                            <span>By AZA Kitchen and Bedroom</span>
+                        </div>
+                    </div>
+                    
+                    <div className="relative group overflow-hidden rounded-[40px] shadow-2xl">
+                        <img src={post.image} alt={post.title} className="w-full aspect-video object-cover transition-transform duration-1000 group-hover:scale-105" />
+                    </div>
+                    
+                    <div className="prose prose-lg md:prose-xl max-w-none text-neutral-700 font-serif leading-relaxed space-y-8">
+                        {post.content}
+                    </div>
+
+                    <div className="border-t border-neutral-200 pt-10 mt-20 flex flex-col items-center text-center">
+                        <h3 className="text-2xl font-serif font-black text-neutral-900 mb-4">Ready to Transform Your Space?</h3>
+                        <p className="text-neutral-600 mb-8 max-w-xl italic">Since our founding in 2022, AZA Kitchen and Bedroom has been delivering high-end bespoke solutions across Birmingham. Let's design your dream interior.</p>
+                        <a href="#contact" className="bg-neutral-900 text-white px-8 py-4 rounded-2xl font-black text-sm uppercase tracking-widest hover:bg-neutral-800 transition-colors shadow-lg">
+                            Request a Consultation
+                        </a>
+                    </div>
+                </article>
+            );
+        };
+
+        const Blog = () => {
+            const [activePostId, setActivePostId] = useState(null);
+
+            const posts = [
+                {
+                    id: 1,
+                    title: "The Ultimate Guide to Modern Kitchen Lighting",
+                    date: "October 10, 2023",
+                    category: "Kitchens",
+                    image: "assets/images/portfolio1.jpg",
+                    excerpt: "Lighting is arguably the most important element of any modern kitchen design. Learn how to layer task, ambient, and accent lighting effectively.",
+                    content: (
+                        <>
+                            <p className="text-2xl leading-relaxed text-neutral-600 mb-8 italic">Lighting is arguably the most important element of any modern kitchen design. Yet, it's often the last thing homeowners consider.</p>
+                            <p>Here at <strong>AZA Kitchen and Bedroom</strong>, established in 2022, we believe that high-end design must be matched with flawless execution. A beautifully crafted bespoke kitchen in Birmingham can look entirely different depending on how you light it. To truly maximize the visual appeal of your custom cabinets, you need a smart, layered lighting approach.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">1. The Foundation: Ambient Lighting</h2>
+                            <p>Ambient lighting acts as the natural light substitute. It's the base layer that allows you to safely navigate your kitchen. We typically recommend flush LED ceiling downlights, evenly spaced to avoid harsh shadows. For luxury fitted kitchens, ensuring this light is diffuse and even is crucial.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">2. Precision and Focus: Task Lighting</h2>
+                            <p>When you're chopping vegetables or reading a recipe, you need focused illumination. This is where task lighting comes in. Under-cabinet LED strips are our go-to solution for bespoke kitchens in Birmingham. They eliminate the shadows your body casts from overhead lights and provide clear, bright light directly onto your pristine quartz or marble worktops.</p>
+
+                            <img src="assets/images/image1.jpg" alt="Task lighting under kitchen cabinets" className="w-full rounded-[30px] my-10 shadow-xl" />
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">3. The Wow Factor: Accent Lighting</h2>
+                            <p>Accent lighting is where your kitchen's personality shines. Plinth lights along the base of your cabinets create a mesmerizing "floating" effect. If you have glass-fronted cabinets showcasing premium glassware, internal spotlights add depth and elegance. Pendant lights hanging over a custom kitchen island not only provide light but act as stunning architectural centerpieces.</p>
+                            
+                            <p><strong>Conclusion:</strong> A well-planned lighting scheme elevates a standard kitchen to a luxury sanctuary. Speak to our design experts at AZA to discover how we integrate advanced lighting solutions into our bespoke kitchen installations.</p>
+                        </>
+                    )
+                },
+                {
+                    id: 2,
+                    title: "Maximising Space with Bespoke Fitted Wardrobes",
+                    date: "September 24, 2023",
+                    category: "Bedrooms",
+                    image: "assets/images/bedroom1.jpg",
+                    excerpt: "Freestanding wardrobes often leave dead space above and on the sides. Discover how floor-to-ceiling fitted wardrobes transform your bedroom storage.",
+                    content: (
+                        <>
+                            <p className="text-2xl leading-relaxed text-neutral-600 mb-8 italic">The secret to a serene, relaxing bedroom isn't just about the bed—it's about eliminating clutter. And the most effective way to eliminate clutter is through intelligent storage.</p>
+                            <p>Since AZA Kitchen and Bedroom was founded in 2022, we have specialized in overcoming one of the most common issues in Birmingham homes: awkward bedroom spaces. Slanted roofs, alcoves, and uneven walls make off-the-shelf, freestanding wardrobes a poor choice. They leave dust-gathering gaps and waste precious vertical space.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">The Floor-to-Ceiling Advantage</h2>
+                            <p>Bespoke fitted wardrobes are designed to utilize every single millimeter. By extending the cabinetry seamlessly from the floor right up to the ceiling, we maximize your storage volume. Seasonal items, suitcases, or spare bedding can be tucked away in the upper tiers, keeping your daily essentials easily accessible at eye level.</p>
+
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">Custom Internals Tailored To You</h2>
+                            <p>Unlike standard wardrobes that give you a single rail and perhaps one shelf, a custom-fitted wardrobe is built around your specific wardrobe. Do you have an extensive shoe collection? We can integrate angled shoe racks. Need space for long dresses or coats? We adjust the hanging heights. Combine this with soft-close drawers and pull-out accessories, and your morning routine becomes effortless.</p>
+                            
+                            <img src="assets/images/bedroom4.jpg" alt="Interior organization of bespoke wardrobe" className="w-full rounded-[30px] my-10 shadow-xl" />
+
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">Enhancing Room Aesthetics</h2>
+                            <p>A fitted wardrobe looks like a natural extension of the room's architecture rather than a bulky piece of furniture dropped into it. With our premium finishes—from minimalist matte slab doors to traditional shaker styles—your storage solutions become a beautiful focal point.</p>
+                        </>
+                    )
+                },
+                {
+                    id: 3,
+                    title: "Top 5 Kitchen Island Design Trends for 2024",
+                    date: "September 12, 2023",
+                    category: "Kitchens",
+                    image: "assets/images/portfolio3.jpg",
+                    excerpt: "From waterfall edges to integrated seating and contrasting cabinetry, explore the top kitchen island trends that are dominating this year.",
+                    content: (
+                        <>
+                            <p className="text-2xl leading-relaxed text-neutral-600 mb-8 italic">The kitchen island is no longer just a prep station; it is the absolute heart of the modern home.</p>
+                            <p>At AZA Kitchen and Bedroom, our Birmingham clients constantly ask for striking, highly functional kitchen islands. Formed in 2022, we pride ourselves on staying ahead of the design curve. Here are the top island trends we are installing right now.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">1. The Dramatic Waterfall Edge</h2>
+                            <p>The waterfall edge involves continuing the countertop material (usually heavily veined quartz or granite) vertically down the sides of the island to the floor. It creates a continuous, breathtaking visual flow that anchors the room beautifully.</p>
+
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">2. Contrasting Cabinetry</h2>
+                            <p>Gone are the days when every cabinet in the kitchen had to match perfectly. We are seeing a huge trend in using a bold, deep color for the island base (such as navy blue or forest green) while keeping the perimeter cabinets a bright white or soft grey. It makes the island stand out as a bespoke piece of furniture.</p>
+                            
+                            <img src="assets/images/portfolio1.jpg" alt="Kitchen island with contrasting base color" className="w-full rounded-[30px] my-10 shadow-xl" />
+
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">3. Integrated Seating & Dining</h2>
+                            <p>More than just a quick breakfast bar, islands are now frequently being designed with integrated, lower-level dining tables attached to them, allowing for a seamless transition from cooking to formal entertaining.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">4. Built-in Appliances</h2>
+                            <p>To free up perimeter counter space, islands are housing sleek induction hobs with downdraft extractors, wine coolers, and even concealed dishwashers.</p>
+                        </>
+                    )
+                },
+                {
+                    id: 4,
+                    title: "Choosing the Right Finishes for Your Bedroom Oasis",
+                    date: "August 28, 2023",
+                    category: "Bedrooms",
+                    image: "assets/images/bedroom3.jpg",
+                    excerpt: "Your bedroom should be a sanctuary of relaxation. Learn how to select calming textures, matte finishes, and the right hardware for your custom wardrobes.",
+                    content: (
+                        <>
+                            <p className="text-2xl leading-relaxed text-neutral-600 mb-8 italic">Your bedroom should immediately lower your heart rate the moment you step through the door.</p>
+                            <p>Choosing the correct finishes for your bespoke fitted wardrobes is crucial in achieving this tranquil atmosphere. Since 2022, AZA Kitchen and Bedroom has been designing luxury sanctuaries in Birmingham, and we know that materials matter.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">Matte vs. Gloss Surfaces</h2>
+                            <p>While high-gloss finishes work brilliantly in ultra-modern kitchens, we generally advise against them for bedrooms. Gloss reflects a lot of light and can feel overly energetic. Instead, soft-touch matte finishes or subtle wood grains absorb light, creating a warmer, cozier, and more inviting environment.</p>
+
+                            <img src="assets/images/bedroom5.jpg" alt="Matte finish minimalist wardrobe" className="w-full rounded-[30px] my-10 shadow-xl" />
+
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">The Power of Color Psychology</h2>
+                            <p>When selecting your wardrobe fascia, consider colors proven to promote sleep and relaxation. Soft sage greens, deep midnight blues, warm taupes, and classic cashmeres are current favorites among our clients. These earthy, grounded tones connect the room to nature.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">Hardware and Handles</h2>
+                            <p>The tactical experience of opening your wardrobe should feel luxurious. Heavy, knurled brass handles or sleek matte black pulls add a touch of boutique hotel luxury. Alternatively, opt for a completely handleless mechanism (push-to-open) for an uninterrupted, minimalist facade that promotes visual calm.</p>
+                        </>
+                    )
+                },
+                {
+                    id: 5,
+                    title: "Handleless Cabinets: The Secret to a Seamless Kitchen",
+                    date: "July 14, 2023",
+                    category: "Kitchens",
+                    image: "assets/images/portfolio2.jpg",
+                    excerpt: "Achieve the ultimate minimalist aesthetic. We explore the push-to-open and J-pull mechanisms that make handleless kitchens so popular.",
+                    content: (
+                        <>
+                            <p className="text-2xl leading-relaxed text-neutral-600 mb-8 italic">Sleek, uninterrupted lines. Uncluttered surfaces. A true modern masterpiece.</p>
+                            <p>The handleless kitchen represents the pinnacle of contemporary interior design. Since AZA Kitchen and Bedroom was established in 2022, our Birmingham workshop has seen a massive surge in demand for this ultra-clean aesthetic.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">How Handleless Works</h2>
+                            <p>There are generally three ways to achieve a handleless look:</p>
+                            <ul className="list-disc pl-6 space-y-4 mb-8">
+                                <li><strong>True Handleless (Gola System):</strong> A continuous metal channel is routed into the cabinet carcass behind the door, allowing your fingers to hook behind the door to pull it open. This creates a striking continuous line across the entire kitchen.</li>
+                                <li><strong>J-Pull Doors:</strong> The actual door has a 'J' shaped groove routed into the top or side edge, giving you a lip to pull against.</li>
+                                <li><strong>Push-to-Open:</strong> A mechanical or electrical touch-latch system where pressing the door pops it open. Perfect for completely flat, minimalist surfaces.</li>
+                            </ul>
+
+                            <img src="assets/images/image3.jpg" alt="True handleless kitchen mechanics" className="w-full rounded-[30px] my-10 shadow-xl" />
+
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">Why Choose Handleless?</h2>
+                            <p>Beyond the obvious visual appeal of an uncluttered space, handleless kitchens are highly practical. They are much easier to clean—no grease or grime gathering around awkward handles. Furthermore, in smaller kitchens, not having handles protruding into the space prevents clothes snagging and gives a greater sense of volumetric space.</p>
+                        </>
+                    )
+                },
+                {
+                    id: 6,
+                    title: "Walk-in vs Built-in: Which Wardrobe suits you?",
+                    date: "June 30, 2023",
+                    category: "Bedrooms",
+                    image: "assets/images/bedroom2.jpg",
+                    excerpt: "Whether you have a sprawling master suite or a compact guest room, finding the exact storage solution is crucial for a serene environment.",
+                    content: (
+                        <>
+                            <p className="text-2xl leading-relaxed text-neutral-600 mb-8 italic">The ultimate luxury conundrum: should you choose a bespoke built-in wardrobe or dedicate a space for a full walk-in closet?</p>
+                            <p>At AZA Kitchen and Bedroom (est. 2022), we design and install both. The right choice depends entirely on your floor plan, lifestyle, and how you interact with your clothing.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">The Case for Built-in Wardrobes</h2>
+                            <p>Built-in (or fitted) wardrobes are the masters of efficiency. They are designed to blend into the existing room, utilizing vertical height from floor to ceiling. They are perfect for master bedrooms where you want to maintain the primary footprint of the room. With sliding doors or sleek handleless hinges, they offer immense storage without dominating the space visually.</p>
+
+                            <img src="assets/images/bedroom1.jpg" alt="Seamless built-in wardrobe" className="w-full rounded-[30px] my-10 shadow-xl" />
+
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">The Dream of the Walk-in Wardrobe</h2>
+                            <p>A walk-in wardrobe is a dedicated sanctuary. If you have an adjoining spare room or a very large master suite, a walk-in provides a boutique shopping experience every morning. The key advantage is visibility: open shelving, dedicated island vanity units, and wrap-around hanging space mean you can see your entire collection at once, making outfit coordination a breeze.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">The Verdict</h2>
+                            <p>If maximizing space in a stylish, compact footprint is your goal, built-ins are unmatched. If you view your clothing collection as an art gallery and have the square footage to spare, let us design you the ultimate walk-in experience.</p>
+                        </>
+                    )
+                },
+                {
+                    id: 7,
+                    title: "Smart Storage: Pull-out Pantries & Hidden Drawers",
+                    date: "May 15, 2023",
+                    category: "Kitchens",
+                    image: "assets/images/image8.jpg",
+                    excerpt: "Tidy space, tidy mind. Discover how integrated spice racks, deep pan drawers, and clever corner solutions can revolutionize your culinary experience.",
+                    content: (
+                        <>
+                            <p className="text-2xl leading-relaxed text-neutral-600 mb-8 italic">The true mark of a luxury kitchen isn't just the exterior facade; it's what happens when you open the doors.</p>
+                            <p>Since our establishment in 2022, AZA Kitchen and Bedroom has championed internal hardware engineering. A beautiful kitchen that is frustrating to cook in is a failed design. Here are the smart storage sub-systems you need.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">The Magic Corner and LeMans Pully</h2>
+                            <p>Corner base cabinets are notoriously difficult to use, often becoming a dark graveyard for lost Tupperware. We utilize engineered articulating shelves (like the LeMans system) that smoothly pull all the contents out of the deep corner directly into the light of the room. No more crawling on your hands and knees to find a pot.</p>
+
+                            <img src="assets/images/portfolio5.jpg" alt="Smart kitchen storage internals" className="w-full rounded-[30px] my-10 shadow-xl" />
+
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">Full-Height Pull-Out Pantries</h2>
+                            <p>A narrow 300mm or 400mm gap is useless for a standard cupboard, but it's perfect for a full-height, heavy-duty pull-out larder. These engineered metal wireworks allow you to access dry goods from both sides simultaneously. Everything is immediately visible, meaning spices and tins never get lost at the back.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">Deep Pan Drawers over Standard Cupboards</h2>
+                            <p>We universally recommend swapping low base cupboards for heavy-duty, soft-close deep drawers. Lifting heavy cast iron pans out of a drawer is ergonomically much safer and easier than bending down and reaching into a low cupboard.</p>
+                        </>
+                    )
+                },
+                {
+                    id: 8,
+                    title: "The Return of Wood Grain in Bedroom Interiors",
+                    date: "April 02, 2023",
+                    category: "Bedrooms",
+                    image: "assets/images/bedroom4.jpg",
+                    excerpt: "Warmth and texture are back. We look at how natural oak and walnut finishes are replacing stark whites in modern bedroom wardrobe designs.",
+                    content: (
+                        <>
+                            <p className="text-2xl leading-relaxed text-neutral-600 mb-8 italic">A resurgence of warmth, tactility, and natural grounding is dominating luxury interior design.</p>
+                            <p>For several years, the prevailing trend in fitted furniture was stark, clinical white gloss. However, at AZA Kitchen and Bedroom (est. 2022), our bespoke design team in Birmingham is witnessing a dramatic and beautiful return to natural wood grains.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">Bringing Nature Indoors</h2>
+                            <p>Bedrooms are meant to be deeply grounding environments. Natural wood textures—whether authentic solid wood veneers or high-quality textured laminates—bring an element of the biophilic (nature-loving) design movement into your home. The irregular patterns of grain give the room a unique character that flat colors simply cannot replicate.</p>
+
+                            <img src="assets/images/bedroom4.jpg" alt="Warm wood grain wardrobe finish" className="w-full rounded-[30px] my-10 shadow-xl" />
+
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">Walnut vs. Oak</h2>
+                            <p>Deep, rich Walnut is incredibly popular for those seeking a moody, masculine, boutique-hotel aesthetic. When paired with warm ambient lighting and brass hardware, it exudes pure luxury. Conversely, light Scandinavian Oak finishes are perfect for smaller or darker rooms, reflecting light while still providing that crucial organic texture.</p>
+                            
+                            <h2 className="text-3xl font-black text-neutral-900 mt-12 mb-6">The Hybrid Approach</h2>
+                            <p>You don't need to commit to a fully wood-paneled room. One of the most stunning approaches is a two-tone design: utilizing soft matte cashmere or stone grey for the primary wardrobe doors, while using rich wood grain for open display shelving, internal drawers, or an integrated dressing table area.</p>
+                        </>
+                    )
+                }
+            ];
+
+            if (activePostId) {
+                const post = posts.find(p => p.id === activePostId);
+                if (post) {
+                    return <BlogPost post={post} onBack={() => setActivePostId(null)} />;
+                }
+            }
+
+            return (
+                <div className="pt-40 px-6 max-w-7xl mx-auto pb-24 animate-fade-in">
+                    <div className="max-w-3xl mb-20">
+                        <div className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-neutral-900/5 border border-neutral-200/50 mb-8 backdrop-blur-md">
+                            <Icon name="BookOpen" className="w-4 h-4 text-neutral-900" />
+                            <span className="text-[10px] font-black uppercase tracking-[0.3em] text-neutral-900">Journal & Insights</span>
+                        </div>
+                        <h2 className="text-5xl md:text-8xl font-serif font-black text-neutral-900 leading-none mb-6">Home <span className="italic text-neutral-500">Décor</span> Blog.</h2>
+                        <p className="text-neutral-500 text-xl font-medium italic">Insights, inspiration, and expert advice for your kitchen and bedroom spaces from our team established in 2022.</p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+                        {posts.map(post => (
+                            <div key={post.id} onClick={() => setActivePostId(post.id)} className="group glass-card rounded-[40px] overflow-hidden border-white/40 shadow-lg hover:shadow-2xl transition-all duration-500 flex flex-col md:flex-row h-full cursor-pointer">
+                                <div className="md:w-2/5 aspect-square md:aspect-auto relative overflow-hidden">
+                                    <img 
+                                        src={post.image} 
+                                        alt={post.title} 
+                                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
+                                    />
+                                    <div className="absolute top-4 left-4 bg-white/90 backdrop-blur text-neutral-900 text-xs font-black uppercase tracking-widest px-4 py-2 rounded-full">
+                                        {post.category}
+                                    </div>
+                                </div>
+                                <div className="md:w-3/5 p-8 md:p-10 flex flex-col justify-center bg-white/40">
+                                    <p className="text-neutral-500 text-sm font-bold tracking-widest mb-4">{post.date}</p>
+                                    <h3 className="text-2xl font-serif font-black text-neutral-900 mb-4 group-hover:underline underline-offset-4 decoration-2">{post.title}</h3>
+                                    <p className="text-neutral-600 italic font-medium leading-relaxed mb-6">{post.excerpt}</p>
+                                    <div className="inline-flex items-center gap-2 text-sm font-black uppercase tracking-widest text-neutral-900 self-start group/btn">
+                                        Read Article <Icon name="ArrowRight" className="w-4 h-4 group-hover/btn:translate-x-2 transition-transform" />
+                                    </div>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            );
+        };
+
+        const Contact = () => {
+            const [formStatus, setFormStatus] = useState('idle'); // idle, sending, success, error
+            const formRef = useRef(null);
+
+            const sendEmail = (e) => {
+                e.preventDefault();
+                if (!formRef.current) return;
+                setFormStatus('sending');
+                
+                emailjs.sendForm('service_8j7eeqq', 'template_i251sic', formRef.current, { publicKey: 'ffb3INt3-tfGtbnpr' })
+                    .then((result) => {
+                        setFormStatus('success');
+                        formRef.current?.reset();
+                        setTimeout(() => {
+                            setFormStatus('idle');
+                            window.location.hash = 'home';
+                        }, 3000);
+                    }, (error) => {
+                        console.error("EmailJS Error:", error);
+                        setFormStatus('error');
+                        setTimeout(() => setFormStatus('idle'), 5000);
+                    });
+            };
+
+            return (
+                <div className="pt-40 px-6 max-w-7xl mx-auto pb-24 animate-fade-in">
+                    <div className="glass-card rounded-[50px] overflow-hidden grid lg:grid-cols-12 border-white/40 shadow-2xl">
+                        <div className="lg:col-span-5 bg-neutral-900 p-12 md:p-20 text-white flex flex-col justify-between">
+                            <div>
+                                <h2 className="text-4xl md:text-7xl font-serif font-black mb-8 leading-none">Let's <span className="italic text-neutral-500">Connect.</span></h2>
+                                <p className="text-neutral-400 text-xl font-medium italic mb-16 leading-relaxed">
+                                    "We're based in Birmingham and serve clients across the Midlands. Reach out for a consultation."
+                                </p>
+                                
+                                <div className="flex flex-col gap-10">
+                                    <div className="flex items-start gap-6 group">
+                                        <div className="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center text-white group-hover:bg-white group-hover:text-neutral-900 transition-all">
+                                            <Icon name="MapPin" className="w-6 h-6" />
+                                        </div>
+                                        <div>
+                                            <p className="text-xs uppercase tracking-widest font-black text-neutral-500 mb-1">Birmingham Studio</p>
+                                            <p className="text-lg font-bold">Birmingham</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div className="flex items-start gap-6 group">
+                                        <div className="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center text-white group-hover:bg-white group-hover:text-neutral-900 transition-all">
+                                            <Icon name="Phone" className="w-6 h-6" />
+                                        </div>
+                                        <div>
+                                            <p className="text-xs uppercase tracking-widest font-black text-neutral-500 mb-1">Direct Contact</p>
+                                            <p className="text-lg font-bold">07883 758995</p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start gap-6 group">
+                                        <div className="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center text-white group-hover:bg-white group-hover:text-neutral-900 transition-all">
+                                            <Icon name="Mail" className="w-6 h-6" />
+                                        </div>
+                                        <div>
+                                            <p className="text-xs uppercase tracking-widest font-black text-neutral-500 mb-1">Email</p>
+                                            <p className="text-lg font-bold">Info@azakitchens.uk</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div className="mt-16 flex gap-6">
+                                <a href="https://www.instagram.com/abuzaid_2222/reels/" target="_blank" rel="noreferrer" className="w-12 h-12 bg-white/10 text-white rounded-2xl flex items-center justify-center hover:bg-white hover:text-neutral-900 transition-all shadow-lg">
+                                    <InstagramLogo className="w-6 h-6" />
+                                </a>
+                                <a href="https://web.facebook.com/profile.php?id=61575408584038" className="w-12 h-12 bg-white/10 text-white rounded-2xl flex items-center justify-center hover:bg-white hover:text-neutral-900 transition-all shadow-lg">
+                                    <FacebookLogo className="w-6 h-6" />
+                                </a>
+                                <a href="https://www.tiktok.com/@aza_kitchen.bedroom" target="_blank" rel="noreferrer" className="w-12 h-12 bg-white/10 text-white rounded-2xl flex items-center justify-center hover:bg-white hover:text-neutral-900 transition-all shadow-lg">
+                                    <TiktokLogo className="w-6 h-6" />
+                                </a>
+                            </div>
+                        </div>
+
+                        <div className="lg:col-span-7 p-12 md:p-24 bg-white/60 relative backdrop-blur-3xl">
+                            <form ref={formRef} onSubmit={sendEmail} className="relative z-10 flex flex-col gap-10">
+                                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                                    <div className="flex flex-col gap-3">
+                                        <label className="text-[10px] uppercase tracking-[0.2em] font-black text-neutral-400 px-1">Full Name</label>
+                                        <input 
+                                            type="text" 
+                                            name="user_name"
+                                            required
+                                            placeholder="John Doe"
+                                            className="bg-white border border-neutral-100 rounded-3xl p-6 focus:outline-none focus:ring-4 focus:ring-neutral-900/5 transition-all text-neutral-900 font-bold shadow-sm"
+                                        />
+                                    </div>
+                                    <div className="flex flex-col gap-3">
+                                        <label className="text-[10px] uppercase tracking-[0.2em] font-black text-neutral-400 px-1">Email</label>
+                                        <input 
+                                            type="email" 
+                                            name="user_email"
+                                            required
+                                            placeholder="john@example.com"
+                                            className="bg-white border border-neutral-100 rounded-3xl p-6 focus:outline-none focus:ring-4 focus:ring-neutral-900/5 transition-all text-neutral-900 font-bold shadow-sm"
+                                        />
+                                    </div>
+                                    <div className="flex flex-col gap-3">
+                                        <label className="text-[10px] uppercase tracking-[0.2em] font-black text-neutral-400 px-1">Phone</label>
+                                        <input 
+                                            type="tel" 
+                                            name="user_phone"
+                                            required
+                                            placeholder="+44 7000 000000"
+                                            className="bg-white border border-neutral-100 rounded-3xl p-6 focus:outline-none focus:ring-4 focus:ring-neutral-900/5 transition-all text-neutral-900 font-bold shadow-sm"
+                                        />
+                                    </div>
+                                </div>
+
+                                <div className="flex flex-col gap-3">
+                                    <label className="text-[10px] uppercase tracking-[0.2em] font-black text-neutral-400 px-1">Project Details</label>
+                                    <textarea 
+                                        name="message"
+                                        rows={6}
+                                        required
+                                        placeholder="Tell us about your kitchen or bedroom wardrobe needs..."
+                                        className="bg-white border border-neutral-100 rounded-3xl p-6 focus:outline-none focus:ring-4 focus:ring-neutral-900/5 transition-all text-neutral-900 font-bold resize-none shadow-sm"
+                                    ></textarea>
+                                </div>
+
+                                <button 
+                                    disabled={formStatus === 'sending' || formStatus === 'success'}
+                                    className="bg-neutral-900 text-white rounded-[32px] p-8 font-black text-2xl shadow-2xl flex items-center justify-center gap-3 hover:bg-neutral-800 transition-all active:scale-95 disabled:opacity-80"
+                                >
+                                    {formStatus === 'idle' && <React.Fragment><Icon name="Send" className="w-8 h-8" /> Send Message</React.Fragment>}
+                                    {formStatus === 'sending' && "Processing..."}
+                                    {formStatus === 'success' && "Thank you. We will contact you back shortly."}
+                                    {formStatus === 'error' && "Error! Please retry."}
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            );
+        };
+
+        // --- App Root ---
+
+        const App = () => {
+            const getInitialPage = () => {
+                const hash = window.location.hash.replace('#', '');
+                return ['home', 'about', 'kitchens', 'wardrobes', 'gallery', 'blog', 'contact'].includes(hash) ? hash : 'home';
+            };
+            const [activePage, setActivePage] = useState(getInitialPage);
+
+            useEffect(() => {
+                const handleHashChange = () => {
+                    setActivePage(getInitialPage());
+                };
+                window.addEventListener('hashchange', handleHashChange);
+                return () => window.removeEventListener('hashchange', handleHashChange);
+            }, []);
+
+            useEffect(() => {
+                window.location.hash = activePage;
+                window.scrollTo(0, 0);
+            }, [activePage]);
+
+            return (
+                <div className="min-h-screen selection:bg-neutral-900 selection:text-white font-sans overflow-x-hidden">
+                    <div className="mesh-bg" />
+                    
+                    <Navbar activePage={activePage} setActivePage={setActivePage} />
+
+                    <main className="min-h-screen">
+                        {activePage === 'home' && <Home setActivePage={setActivePage} />}
+                        {activePage === 'about' && <About />}
+                        {activePage === 'kitchens' && <KitchensPortfolio />}
+                        {activePage === 'wardrobes' && <WardrobesPortfolio />}
+                        {activePage === 'gallery' && <Gallery />}
+                        {activePage === 'blog' && <Blog />}
+                        {activePage === 'contact' && <Contact />}
+                    </main>
+
+                    <Footer />
+                    <FloatingWhatsApp />
+                </div>
+            );
+        };
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>

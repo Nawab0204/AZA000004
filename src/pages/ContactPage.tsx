@@ -1,21 +1,17 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { MapPin, Phone, Mail, Clock, MessageCircle } from 'lucide-react';
 import { ConsultationForm } from '../components/ConsultationForm';
 import { SocialLinksRow } from '../components/SocialIcons';
 import { StudioLocationMap } from '../components/StudioLocationMap';
 import { CONTACT_INFO, PLACEHOLDER_BUSINESS_INFO } from '../data/siteData';
 
-type EnquiryMode = 'consultation' | 'general';
-
 export const ContactPage: React.FC = () => {
-  const [enquiryMode, setEnquiryMode] = useState<EnquiryMode>('consultation');
-
   return (
     <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 space-y-12">
       {/* Header */}
       <div className="max-w-3xl space-y-4">
         <p className="text-xs font-medium text-[#9A5B13] tracking-wide">
-          Contact & Consultation
+          Contact &amp; Consultation
         </p>
         <h1 className="font-display text-4xl sm:text-5xl font-semibold text-[#1C1917] leading-tight">
           {CONTACT_INFO.heading}
@@ -115,61 +111,18 @@ export const ContactPage: React.FC = () => {
 
           <div className="pt-4 border-t border-[#E5DFD7] space-y-2 text-xs text-[#57534E] leading-relaxed">
             <p className="font-semibold text-[#1C1917]">Helpful details to include:</p>
-            <p>— Approximate room width, length, and ceiling height.</p>
-            <p>— Which space(s) you are planning and any renovation timescales.</p>
-            <p>— Preferred cabinet style (handleless, shaker, fluted timber, or sliding doors).</p>
+            <p>&mdash; Which space you are planning (kitchen, bedroom wardrobe, or media wall).</p>
+            <p>&mdash; Approximate room sizes or preferred supplier range if already quoted.</p>
+            <p>&mdash; Best time of day (Mon&ndash;Fri, 9am&ndash;5pm) to call you back.</p>
           </div>
         </aside>
 
-        {/* Right Column: Dual-Mode Interactive Form */}
-        <div className="lg:col-span-7 space-y-4">
-          <div
-            role="tablist"
-            aria-label="Choose enquiry form type"
-            className="inline-flex items-center gap-1.5 p-1.5 bg-[#F3EFEA] border border-[#E5DFD7] rounded-xl"
-          >
-            <button
-              type="button"
-              role="tab"
-              aria-selected={enquiryMode === 'consultation'}
-              onClick={() => setEnquiryMode('consultation')}
-              className={`px-4 py-2 text-sm font-medium rounded-lg transition-colors min-h-[40px] whitespace-nowrap ${
-                enquiryMode === 'consultation'
-                  ? 'bg-white text-[#1C1917] shadow-xs'
-                  : 'text-[#57534E] hover:text-[#1C1917]'
-              }`}
-            >
-              Design Consultation
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={enquiryMode === 'general'}
-              onClick={() => setEnquiryMode('general')}
-              className={`px-4 py-2 text-sm font-medium rounded-lg transition-colors min-h-[40px] whitespace-nowrap ${
-                enquiryMode === 'general'
-                  ? 'bg-white text-[#1C1917] shadow-xs'
-                  : 'text-[#57534E] hover:text-[#1C1917]'
-              }`}
-            >
-              General Contact
-            </button>
-          </div>
-
-          {enquiryMode === 'consultation' ? (
-            <ConsultationForm
-              key="consultation"
-              formTitle="Book a Design Consultation"
-              submitLabel="Submit Consultation Request"
-            />
-          ) : (
-            <ConsultationForm
-              key="general"
-              defaultSpace="Multiple Rooms"
-              formTitle="Send a General Enquiry"
-              submitLabel="Send Enquiry"
-            />
-          )}
+        {/* Right Column: Clean EmailJS Contact Form */}
+        <div className="lg:col-span-7">
+          <ConsultationForm
+            formTitle="Send Us a Message"
+            submitLabel="Send Message"
+          />
         </div>
       </div>
 
